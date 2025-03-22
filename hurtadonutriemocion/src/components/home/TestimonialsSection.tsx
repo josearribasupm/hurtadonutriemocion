@@ -22,10 +22,11 @@ const TestimonialsSection: React.FC = () => {
             <div>
                 {testimonials.map((testimonial, index) => (
                     <div key={index}>
-                        <p>"{testimonial.feedback}"</p>
+                        <p>&quot;{testimonial.feedback}&quot;</p>
                         <p>- {testimonial.name}</p>
                     </div>
                 ))}
+                <p>'This nutrition program changed my life'</p>
             </div>
         </section>
     );

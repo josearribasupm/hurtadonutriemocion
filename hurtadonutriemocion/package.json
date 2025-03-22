@@ -6,7 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "export": "next export"
+    "export": "npm run build && next export"
   },
   "dependencies": {
     "next": "latest",
@@ -14,11 +14,12 @@
     "react-dom": "latest"
   },
   "devDependencies": {
-    "typescript": "latest",
+    "@types/node": "22.13.11",
     "@types/react": "latest",
     "@types/react-dom": "latest",
     "eslint": "latest",
     "eslint-config-next": "latest",
-    "prettier": "latest"
+    "prettier": "latest",
+    "typescript": "latest"
   }
 }

@@ -1,7 +1,10 @@
-module.exports = {
+/** @type {import('next').NextConfig} */
+const nextConfig = {
   reactStrictMode: true,
-  exportTrailingSlash: true,
+  output: 'export',
   images: {
-    domains: ['your-image-domain.com'], // Replace with your image domain if needed
+    unoptimized: true,
   },
 };
+
+module.exports = nextConfig;
