@@ -1,2 +1,0 @@
-# hurtadonutriemocion
-Hurtado Nutriemocion
