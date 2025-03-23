@@ -7,7 +7,7 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
-  distDir: 'docs', // Genera la carpeta "docs" en la raíz del proyecto
+  distDir: 'docs',
 };
 
 module.exports = nextConfig;
