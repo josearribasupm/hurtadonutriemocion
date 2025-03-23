@@ -1,9 +1,16 @@
 import React from 'react';
+import Image from 'next/image';
 
 const Home: React.FC = () => {
     return (
         <div style={styles.container}>
-            <img src="/images/hurtado.jpg" alt="Página en construcción" style={styles.image} />
+            <Image
+                src="/images/hurtado.jpg" // Ruta relativa a la carpeta `public`
+                alt="Página en construcción"
+                width={800} // Ancho de la imagen
+                height={600} // Alto de la imagen
+                style={styles.image}
+            />
             <h1 style={styles.text}>Página en construcción</h1>
         </div>
     );
@@ -20,8 +27,6 @@ const styles = {
         textAlign: 'center' as const,
     },
     image: {
-        maxWidth: '80%',
-        height: 'auto',
         marginBottom: '20px',
     },
     text: {

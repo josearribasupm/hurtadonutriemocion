@@ -5,12 +5,12 @@ const nextConfig = {
   reactStrictMode: true,
   output: 'export',
   images: {
-    unoptimized: true, // Para evitar problemas con las imágenes
+    unoptimized: true, // Desactiva la optimización de imágenes para sitios estáticos
   },
-  distDir: 'docs', // Genera la carpeta "docs" para la exportación
+  distDir: 'docs', // Carpeta de salida para GitHub Pages
   ...(isProd && {
-    basePath: '/hurtadonutriemocion', // Esto ajusta la base path a la subcarpeta
-    assetPrefix: '/hurtadonutriemocion', // Esto ajusta la ruta de los archivos estáticos
+    basePath: '/hurtadonutriemocion', // Cambia esto si usas un subdirectorio
+    assetPrefix: '/hurtadonutriemocion', // Cambia esto si usas un subdirectorio
   }),
 };
 
