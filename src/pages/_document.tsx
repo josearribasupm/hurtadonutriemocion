@@ -1,21 +1,25 @@
-import Document, { Html, Head, Main, NextScript } from 'next/document';
+import { Html, Head, Main, NextScript } from 'next/document';
 
-class MyDocument extends Document {
-  render() {
+const Document = () => {
     return (
-      <Html lang="en">
-        <Head>
-          <link rel="icon" href="/favicon.svg" />
-          <meta name="description" content="Nutritional coaching website" />
-          <meta name="viewport" content="width=device-width, initial-scale=1" />
-        </Head>
-        <body>
-          <Main />
-          <NextScript />
-        </body>
-      </Html>
+        <Html lang="es">
+            <Head>
+                <title>hurtadonutriemocion.com - María José Hurtado - Coach Nutricional y Emocional | Getafe | Madrid</title>
+                <meta
+                    name="keywords"
+                    content="Dietética,Nutrición,Alimentación,Coach,Emocional,Nutriemocional,Getafe,Madrid"
+                />
+                <meta
+                    name="description"
+                    content="María José Hurtado Moyano: Coach Nutricional y Emocional - Getafe (Madrid)"
+                />
+            </Head>
+            <body>
+                <Main />
+                <NextScript />
+            </body>
+        </Html>
     );
-  }
-}
+};
 
-export default MyDocument;
+export default Document;
