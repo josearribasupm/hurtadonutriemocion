@@ -9,8 +9,8 @@ const nextConfig = {
   },
   distDir: 'docs', // Carpeta de salida para GitHub Pages
   ...(isProd && {
-    basePath: process.env.NEXT_PUBLIC_BASE_PATH || '', // Usa la variable de entorno
-    assetPrefix: process.env.NEXT_PUBLIC_BASE_PATH || '', // Usa la variable de entorno
+    basePath: '/hurtadonutriemocion', // Prefijo para las rutas en GitHub Pages
+    assetPrefix: '/hurtadonutriemocion', // Prefijo para los recursos estáticos
   }),
 };
 
