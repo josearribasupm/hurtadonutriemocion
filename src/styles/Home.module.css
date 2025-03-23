@@ -44,15 +44,14 @@
 
 .imageWrapper {
   position: relative;
-  width: 100%; /* Por defecto, ocupa todo el ancho */
-  height: auto;
+  width: 100%; /* Ocupa todo el ancho de la pantalla */
+  height: 50vh; /* Ajusta la altura al 50% de la pantalla */
   max-width: 800px; /* Tamaño máximo para pantallas grandes */
-    aspect-ratio: 4 / 3;
 }
 
-@media (min-width: 768px) {
+@media (max-width: 768px) {
   .imageWrapper {
-    width: 50%; /* En pantallas grandes, ocupa el 50% del ancho */
+    height: 60vh; /* Aumenta la altura en dispositivos móviles */
   }
 }
 
