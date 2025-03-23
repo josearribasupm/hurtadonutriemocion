@@ -1,12 +1,15 @@
 import React from 'react';
+import styles from './Hero.module.css';
 
 const Hero: React.FC = () => {
     return (
-        <section className="hero">
-            <div className="hero-content">
-                <h1>Welcome to Hurtado Nutriemocion</h1>
-                <p>Your journey to better nutrition starts here.</p>
-                <a href="#services" className="cta-button">Explore Our Services</a>
+        <section className={styles.hero}>
+            <div className={styles.content}>
+                <h1>Bienvenido a Hurtado NutriEmoción.com</h1>
+                <p>Nutrición y emociones para una vida saludable.</p>
+                <a href="#services" className={styles.cta}>
+                    Descubre nuestros servicios
+                </a>
             </div>
         </section>
     );

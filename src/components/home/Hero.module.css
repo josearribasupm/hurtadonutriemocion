@@ -1,0 +1,41 @@
+.hero {
+    background: linear-gradient(to right, #ff7f50, #ff6f61); /* Fondo degradado */
+    color: white;
+    height: 100vh; /* Ocupa toda la altura de la ventana */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.content {
+    max-width: 800px;
+}
+
+.content h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.content p {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.cta {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: #ff5722; /* Botón con un color llamativo */
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    transition: background-color 0.3s ease;
+}
+
+.cta:hover {
+    background-color: #e64a19; /* Color más oscuro al pasar el cursor */
+}

@@ -1,20 +1,23 @@
 import React from 'react';
+import styles from './ServicesSection.module.css';
 
 const ServicesSection: React.FC = () => {
     return (
-        <section>
-            <h2>Our Services</h2>
-            <div>
-                <h3>Nutritional Coaching</h3>
-                <p>Personalized coaching to help you achieve your health goals.</p>
-            </div>
-            <div>
-                <h3>Meal Planning</h3>
-                <p>Custom meal plans tailored to your dietary needs.</p>
-            </div>
-            <div>
-                <h3>Workshops</h3>
-                <p>Interactive workshops to educate and inspire.</p>
+        <section className={styles.services}>
+            <h2 className={styles.title}>Nuestros Servicios</h2>
+            <div className={styles.grid}>
+                <div className={styles.card}>
+                    <h3>Asesoramiento Nutricional</h3>
+                    <p>Planes personalizados para mejorar tu salud y bienestar.</p>
+                </div>
+                <div className={styles.card}>
+                    <h3>Gestión Emocional</h3>
+                    <p>Aprende a manejar tus emociones para una vida equilibrada.</p>
+                </div>
+                <div className={styles.card}>
+                    <h3>Planes Personalizados</h3>
+                    <p>Soluciones adaptadas a tus necesidades específicas.</p>
+                </div>
             </div>
         </section>
     );

@@ -1,4 +1,5 @@
 import React from 'react';
+import styles from './TestimonialsSection.module.css';
 
 const testimonials = [
     {
@@ -17,16 +18,17 @@ const testimonials = [
 
 const TestimonialsSection: React.FC = () => {
     return (
-        <section>
-            <h2>What Our Clients Say</h2>
-            <div>
-                {testimonials.map((testimonial, index) => (
-                    <div key={index}>
-                        <p>{testimonial.feedback}</p>
-                        <p>- {testimonial.name}</p>
-                    </div>
-                ))}
-                <p>This nutrition program changed my life</p>
+        <section className={styles.testimonials}>
+            <h2 className={styles.title}>Testimonios</h2>
+            <div className={styles.grid}>
+                <div className={styles.card}>
+                    <p>"Gracias a Hurtado NutriEmoción, he mejorado mi salud y mi bienestar emocional."</p>
+                    <h4>- Cliente Satisfecho</h4>
+                </div>
+                <div className={styles.card}>
+                    <p>"Un servicio excepcional y un equipo muy profesional."</p>
+                    <h4>- Cliente Feliz</h4>
+                </div>
             </div>
         </section>
     );
