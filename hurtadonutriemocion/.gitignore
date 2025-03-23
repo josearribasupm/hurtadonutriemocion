@@ -36,3 +36,5 @@ next-env.d.ts
 # Ignore docs if not used for GitHub Pages
 # (Remove this line if you're using docs for GitHub Pages)
 # /docs
+
+.DS_Store

@@ -7,8 +7,7 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
-  distDir: 'docs', // Cambia la carpeta de salida a "docs"
-  // Configuración específica para producción
+  distDir: 'docs', // Genera la carpeta "docs" en la raíz del proyecto
   ...(isProd && {
     basePath: '/hurtadonutriemocion', // Cambia esto si tu repositorio tiene otro nombre
     assetPrefix: '/hurtadonutriemocion',
