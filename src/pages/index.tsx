@@ -5,11 +5,12 @@ const Home: React.FC = () => {
     return (
         <div style={styles.container}>
             <Image
-                src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/images/hurtado-nutriemocion.jpg`}
-                alt="Página en construcción"
-                width={800}
-                height={600}
-                style={styles.image}
+            src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/images/hurtado-nutriemocion.jpg`}
+            alt="Página en construcción"
+            layout="responsive"
+            width={800}
+            height={600}
+            style={styles.image}
             />
             <h1 style={styles.text}>Página en construcción</h1>
         </div>
