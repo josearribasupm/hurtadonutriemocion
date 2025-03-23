@@ -6,6 +6,7 @@
 
 # Static export output (except docs for GitHub Pages)
 /out
+/docs
 
 # Production build output
 /build
