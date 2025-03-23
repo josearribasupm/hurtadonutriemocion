@@ -5,10 +5,10 @@ const Home: React.FC = () => {
     return (
         <div style={styles.container}>
             <Image
-                src="/images/hurtado-nutriemocion.jpg" // Ruta relativa a la carpeta `public`
+                src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/images/hurtado-nutriemocion.jpg`}
                 alt="Página en construcción"
-                width={800} // Ancho de la imagen
-                height={600} // Alto de la imagen
+                width={800}
+                height={600}
                 style={styles.image}
             />
             <h1 style={styles.text}>Página en construcción</h1>
