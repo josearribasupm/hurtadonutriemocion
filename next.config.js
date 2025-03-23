@@ -9,8 +9,8 @@ const nextConfig = {
   },
   distDir: 'docs', // Carpeta de salida para GitHub Pages
   ...(isProd && {
-    basePath: '/hurtadonutriemocion', // Cambia esto si usas un subdirectorio
-    assetPrefix: '/hurtadonutriemocion', // Cambia esto si usas un subdirectorio
+    basePath: '/hurtadonutriemocion', // Prefijo para las rutas en GitHub Pages
+    assetPrefix: '/hurtadonutriemocion', // Prefijo para los recursos estáticos
   }),
 };
 

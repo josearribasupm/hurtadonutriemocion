@@ -5,7 +5,7 @@ const Home: React.FC = () => {
     return (
         <div style={styles.container}>
             <Image
-                src="/images/hurtado.jpg" // Ruta relativa a la carpeta `public`
+                src="/images/hurtado-nutriemocion.jpg" // Ruta relativa a la carpeta `public`
                 alt="Página en construcción"
                 width={800} // Ancho de la imagen
                 height={600} // Alto de la imagen
