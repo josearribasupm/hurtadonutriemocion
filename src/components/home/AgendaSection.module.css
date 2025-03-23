@@ -1,0 +1,45 @@
+.container {
+    text-align: center;
+    background: linear-gradient(to bottom, #f5e9c0, #91b396); /* Fondo degradado amarillo a verde */
+    padding: 60px 20px; /* Espaciado más amplio */
+    color: #333; /* Texto oscuro */
+    position: relative;
+    border-radius: 8px; /* Bordes redondeados */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra para destacar la sección */
+}
+
+.container h1 {
+    margin: 10px 0;
+    font-size: 2.5rem;
+    color: #91b396; /* Verde */
+}
+
+.container h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #333; /* Texto oscuro */
+}
+
+.container .divider {
+    width: 80%;
+    height: 2px;
+    background-color: #91b396; /* Verde */
+    margin: 20px auto;
+}
+
+.container .infoLink {
+    color: #91b396; /* Verde */
+    text-decoration: underline;
+    display: block;
+    margin-top: 10px;
+    font-size: 1rem;
+}
+
+.container .quote {
+    font-style: italic;
+    font-size: 1.2rem;
+    margin-top: 30px;
+    color: #555; /* Texto más claro */
+    line-height: 1.6;
+}

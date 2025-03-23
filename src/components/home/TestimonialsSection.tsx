@@ -3,16 +3,18 @@ import styles from './TestimonialsSection.module.css';
 
 const testimonials = [
     {
-        name: "John Doe",
-        feedback: "The nutritional coaching has transformed my life! I feel healthier and more energetic.",
+        name: "Raquel Rojas",
+        feedback:
+            "Los conozco desde hace mucho años, siempre atentos, sencillos y sobre todo muy profesionales. Deseo que todo os vaya muy bien, porque os lo merecéis. Un fuerte abrazo desde Cantabria.",
     },
     {
-        name: "Jane Smith",
-        feedback: "I learned so much about nutrition and how to maintain a balanced diet. Highly recommend!",
+        name: "Paco Miñambres",
+        feedback: "Este señor hace milagros!! Y sin pasar hambre, os lo recomiendo.",
     },
     {
-        name: "Alice Johnson",
-        feedback: "The personalized coaching plan was exactly what I needed to reach my goals.",
+        name: "Miguel Angel Luque",
+        feedback:
+            "Muy bien es una persona muy agradable y cercana, te trata con mucho respeto y te da la sensación de conocerle de toda la vida, yo estoy muy contento con él como persona y como profesional, además acompañan los resultados, poco a poco y sin agobios. UN 10.",
     },
 ];
 
@@ -20,15 +22,17 @@ const TestimonialsSection: React.FC = () => {
     return (
         <section className={styles.testimonials}>
             <h2 className={styles.title}>Testimonios</h2>
+            <p className={styles.description}>
+                Descubre por qué nuestros clientes me recomiendan. Sus opiniones hablan por sí solas. Únete a ellos y
+                experimenta lo que te ofrezco para lograr tus objetivos.
+            </p>
             <div className={styles.grid}>
-                <div className={styles.card}>
-                    <p>"Gracias a Hurtado NutriEmoción, he mejorado mi salud y mi bienestar emocional."</p>
-                    <h4>- Cliente Satisfecho</h4>
-                </div>
-                <div className={styles.card}>
-                    <p>"Un servicio excepcional y un equipo muy profesional."</p>
-                    <h4>- Cliente Feliz</h4>
-                </div>
+                {testimonials.map((testimonial, index) => (
+                    <div key={index} className={styles.card}>
+                        <p>"{testimonial.feedback}"</p>
+                        <h4>- {testimonial.name}</h4>
+                    </div>
+                ))}
             </div>
         </section>
     );

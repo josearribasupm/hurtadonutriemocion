@@ -1,17 +1,19 @@
 import React from 'react';
+import Image from 'next/image';
+import styles from './Header.module.css';
 
 const Header: React.FC = () => {
     return (
-        <header>
-            <h1>Hurtado Nutriemocion</h1>
-            <nav>
-                <ul>
-                    <li><a href="/">Home</a></li>
-                    <li><a href="/about">About</a></li>
-                    <li><a href="/services">Services</a></li>
-                    <li><a href="/contact">Contact</a></li>
-                </ul>
-            </nav>
+        <header className={styles.header}>
+            <div className={styles.logo}>
+                <Image
+                    src="/images/logo.png" // Cambia esta ruta al logotipo que tengas en la carpeta `public/images`
+                    alt="Logotipo"
+                    layout="responsive" // Ajusta la imagen proporcionalmente
+                    width={260} // Relación de aspecto (puedes ajustar según el diseño)
+                    height={121}
+                />
+            </div>
         </header>
     );
 };

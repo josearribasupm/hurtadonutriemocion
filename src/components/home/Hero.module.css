@@ -1,12 +1,12 @@
 .hero {
-    background: linear-gradient(to right, #ff7f50, #ff6f61); /* Fondo degradado */
+    background: linear-gradient(to right, #91b396, #f5e9c0); /* Fondo degradado verde a amarillo */
     color: white;
-    height: 100vh; /* Ocupa toda la altura de la ventana */
+    min-height: 40vh; /* Ocupa al menos el 60% de la altura de la ventana */
     display: flex;
     align-items: center;
     justify-content: center;
     text-align: center;
-    padding: 0 20px;
+    padding: 40px 20px; /* Espaciado adicional */
 }
 
 .content {
@@ -28,7 +28,7 @@
 .cta {
     display: inline-block;
     padding: 15px 30px;
-    background-color: #ff5722; /* Botón con un color llamativo */
+    background-color: #91b396; /* Botón verde */
     color: white;
     text-decoration: none;
     border-radius: 5px;
@@ -37,5 +37,5 @@
 }
 
 .cta:hover {
-    background-color: #e64a19; /* Color más oscuro al pasar el cursor */
+    background-color: #6f8d75; /* Color verde más oscuro al pasar el cursor */
 }

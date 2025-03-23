@@ -1,16 +1,12 @@
 import React from 'react';
+import Header from './Header';
 
 const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
     return (
-        <div>
-            <header>
-                {/* Header component can be included here */}
-            </header>
+        <>
+            <Header />
             <main>{children}</main>
-            <footer>
-                {/* Footer component can be included here */}
-            </footer>
-        </div>
+        </>
     );
 };
 
