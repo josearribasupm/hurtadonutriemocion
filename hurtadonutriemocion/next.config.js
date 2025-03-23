@@ -5,6 +5,8 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  basePath: '/hurtadonutriemocion',
+  assetPrefix: '/hurtadonutriemocion',
 };
 
 module.exports = nextConfig;

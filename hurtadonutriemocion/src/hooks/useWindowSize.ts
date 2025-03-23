@@ -1,9 +1,14 @@
-import { useEffect, useState } from 'react';
+import { useState, useEffect } from 'react';
 
-const useWindowSize = () => {
-    const [windowSize, setWindowSize] = useState({
-        width: undefined,
-        height: undefined,
+type WindowSize = {
+    width: number;
+    height: number;
+};
+
+const useWindowSize = (): WindowSize => {
+    const [windowSize, setWindowSize] = useState<WindowSize>({
+        width: 0, // Valor inicial predeterminado
+        height: 0, // Valor inicial predeterminado
     });
 
     useEffect(() => {
@@ -14,9 +19,13 @@ const useWindowSize = () => {
             });
         };
 
+        // Configurar el listener de resize
         window.addEventListener('resize', handleResize);
-        handleResize(); // Call handler right away so state gets updated with initial window size
 
+        // Llamar a handleResize para establecer el tamaño inicial
+        handleResize();
+
+        // Limpiar el listener al desmontar el componente
         return () => window.removeEventListener('resize', handleResize);
     }, []);
 

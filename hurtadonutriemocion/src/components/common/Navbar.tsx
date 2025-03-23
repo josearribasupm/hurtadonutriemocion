@@ -1,21 +1,24 @@
 import React from 'react';
 import Link from 'next/link';
+import { useRouter } from 'next/router';
 
 const Navbar: React.FC = () => {
+    const { basePath } = useRouter();
+
     return (
         <nav>
             <ul>
                 <li>
-                    <Link href="/">Home</Link>
+                    <Link href={`${basePath}/`}>Home</Link>
                 </li>
                 <li>
-                    <Link href="/about">About</Link>
+                    <Link href={`${basePath}/about`}>About</Link>
                 </li>
                 <li>
-                    <Link href="/services">Services</Link>
+                    <Link href={`${basePath}/services`}>Services</Link>
                 </li>
                 <li>
-                    <Link href="/contact">Contact</Link>
+                    <Link href={`${basePath}/contact`}>Contact</Link>
                 </li>
             </ul>
         </nav>
