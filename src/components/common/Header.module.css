@@ -1,10 +1,11 @@
 .header {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 1rem;
-  background: linear-gradient(90deg, #91b396, #f5e9c0); /* Degradado verde a amarillo */
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Sombra para el header */
+    background: var(--color-green-light); /* Fondo igual al Hero */
+    color: var(--color-green-dark);
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 4px var(--color-shadow); /* Sombra sutil */
 }
 
 .logo {

@@ -1,0 +1,43 @@
+.cookieBanner {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--color-green-dark); /* Fondo verde oscuro */
+    color: var(--color-white); /* Texto blanco */
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000; /* Asegura que esté encima de otros elementos */
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.2); /* Sombra superior */
+}
+
+.cookieBanner p {
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    color: var(--color-white); /* Texto blanco */
+}
+
+.cookieBanner .link {
+    color: var(--color-yellow-light); /* Amarillo claro */
+    text-decoration: underline;
+    margin-left: 5px;
+}
+
+.cookieBanner .button {
+    background-color: var(--color-yellow-light); /* Botón amarillo */
+    color: var(--color-green-dark); /* Texto verde oscuro */
+    border: none;
+    border-radius: 5px;
+    padding: 8px 15px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.cookieBanner .button:hover {
+    background-color: var(--color-white); /* Botón blanco al pasar el cursor */
+    color: var(--color-green-dark);
+}

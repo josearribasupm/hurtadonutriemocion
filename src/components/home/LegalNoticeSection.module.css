@@ -1,0 +1,25 @@
+.legalNotice {
+    background-color: var(--color-gray-light); /* Fondo gris claro */
+    padding: 60px 20px;
+    text-align: left;
+    color: var(--color-brown-dark); /* Marrón oscuro */
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.title {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: var(--color-green-dark); /* Verde oscuro */
+}
+
+.text {
+    font-size: 1rem;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    color: var(--color-brown-dark); /* Marrón oscuro */
+}

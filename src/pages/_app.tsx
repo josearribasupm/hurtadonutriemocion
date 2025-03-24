@@ -1,6 +1,7 @@
 import React from 'react';
 import Head from 'next/head';
 import '../styles/globals.css';
+import CookieBanner from '../components/common/CookieBanner';
 
 const App = ({ Component, pageProps }: any) => {
     return (
@@ -17,6 +18,7 @@ const App = ({ Component, pageProps }: any) => {
                 />
             </Head>
             <Component {...pageProps} />
+            <CookieBanner />
         </>
     );
 };

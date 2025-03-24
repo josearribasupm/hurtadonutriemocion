@@ -1,41 +1,61 @@
 .hero {
-    background: linear-gradient(to right, #91b396, #f5e9c0); /* Fondo degradado verde a amarillo */
-    color: white;
-    min-height: 40vh; /* Ocupa al menos el 60% de la altura de la ventana */
+    background: var(--color-green-light); /* Fondo unificado con el Header */
+    color: var(--color-green-dark);
+    min-height: 60vh; /* Aumenta la altura para que se vea más integrado */
     display: flex;
     align-items: center;
     justify-content: center;
     text-align: center;
-    padding: 40px 20px; /* Espaciado adicional */
+    padding: 60px 20px; /* Más espacio para mayor elegancia */
+    position: relative; /* Necesario para la onda */
 }
 
 .content {
     max-width: 800px;
 }
 
-.content h1 {
+.hero h1 {
     font-size: 3rem;
     margin-bottom: 20px;
     font-weight: bold;
+    color: var(--color-green-dark); /* Asegura consistencia con el Header */
 }
 
-.content p {
+.hero p {
     font-size: 1.5rem;
     margin-bottom: 30px;
     line-height: 1.6;
+    color: var(--color-brown-dark); /* Marrón oscuro para contraste */
 }
 
-.cta {
+.hero .cta {
     display: inline-block;
     padding: 15px 30px;
-    background-color: #91b396; /* Botón verde */
-    color: white;
+    background-color: var(--color-green-medium);
+    color: var(--color-white);
     text-decoration: none;
     border-radius: 5px;
     font-size: 1.2rem;
     transition: background-color 0.3s ease;
 }
 
-.cta:hover {
-    background-color: #6f8d75; /* Color verde más oscuro al pasar el cursor */
+.hero .cta:hover {
+    background-color: var(--color-green-dark);
+}
+
+/* Onda para conectar con la siguiente sección */
+.wave {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    overflow: hidden;
+    line-height: 0;
+}
+
+.wave svg {
+    display: block;
+    width: 100%;
+    height: 100%;
 }

@@ -1,0 +1,47 @@
+.certificates {
+    background-color: var(--color-green-light); /* Fondo verde claro */
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.title {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: var(--color-green-dark); /* Verde oscuro */
+}
+
+.description {
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+    line-height: 1.6;
+    color: var(--color-brown-dark); /* Marrón oscuro */
+}
+
+.swiper {
+    padding: 20px 0;
+}
+
+.slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px var(--color-shadow); /* Sombra suave */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.image:hover {
+    transform: scale(1.05); /* Efecto de zoom al pasar el cursor */
+    box-shadow: 0 8px 15px var(--color-shadow-hover); /* Sombra más intensa */
+}

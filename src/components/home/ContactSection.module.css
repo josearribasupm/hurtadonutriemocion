@@ -1,25 +1,31 @@
 .contact {
-    background-color: #ff7f50; /* Fondo naranja */
-    color: white;
-    padding: 50px 20px;
+    background-color: #ffffff; /* Fondo blanco para coincidir con la onda de ServicesSection */
+    color: #1b5e20; /* Verde oscuro */
+    padding: 80px 20px;
     text-align: center;
 }
 
+.contact .wave svg path {
+    fill: var(--color-white);
+}
+
 .container {
-    max-width: 800px;
+    max-width: 1200px;
     margin: 0 auto;
 }
 
 .title {
-    font-size: 2.5rem;
-    margin-bottom: 20px;
+    font-size: 2rem;
+    margin-bottom: 40px;
     font-weight: bold;
+    color: var(--color-green-dark); /* Verde oscuro */
 }
 
 .description {
     font-size: 1.2rem;
     margin-bottom: 30px;
     line-height: 1.6;
+    color: #388e3c; /* Verde medio */
 }
 
 .email {
@@ -27,12 +33,50 @@
     font-size: 1.2rem;
     color: white;
     text-decoration: none;
-    background-color: #ff5722; /* Botón con un color llamativo */
+    background-color: #43a047; /* Botón verde */
     padding: 15px 30px;
     border-radius: 5px;
     transition: background-color 0.3s ease;
 }
 
 .email:hover {
-    background-color: #e64a19; /* Color más oscuro al pasar el cursor */
+    background-color: #2e7d32; /* Verde más oscuro */
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Dos columnas responsivas */
+    gap: 20px;
+    justify-content: center;
+}
+
+.card {
+    background: var(--color-white); /* Fondo blanco */
+    border-radius: 12px; /* Bordes redondeados */
+    box-shadow: 0 4px 10px var(--color-shadow); /* Sombra suave */
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Efecto de elevación */
+    box-shadow: 0 8px 15px var(--color-shadow-hover); /* Sombra más intensa */
+}
+
+.card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: var(--color-green-medium); /* Verde medio */
+}
+
+.card p {
+    font-size: 1rem;
+    color: var(--color-brown-dark); /* Marrón oscuro */
+}
+
+.icon {
+    font-size: 2rem; /* Tamaño del ícono */
+    color: var(--color-green-medium); /* Verde medio */
+    margin-bottom: 10px;
 }

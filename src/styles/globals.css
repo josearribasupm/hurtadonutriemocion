@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;700&display=swap');
+
 /* This file is intentionally left blank. */
 
 /* Basic Reset */
@@ -7,17 +9,37 @@
   padding: 0;
 }
 
+:root {
+    --color-green-light: #e8f5e9; /* Verde claro */
+    --color-green-medium: #2e7d32; /* Verde medio */
+    --color-green-dark: #1b5e20; /* Verde oscuro */
+    --color-yellow-light: #fffde7; /* Amarillo claro */
+    --color-brown-dark: #4e342e; /* Marrón oscuro */
+    --color-white: #ffffff; /* Blanco */
+    --color-gray-light: #f5f5f5; /* Gris claro */
+    --color-shadow: rgba(0, 0, 0, 0.1); /* Sombra suave */
+    --color-shadow-hover: rgba(0, 0, 0, 0.2); /* Sombra al pasar el cursor */
+}
+
 html,
 body {
   max-width: 100vw;
   overflow-x: hidden;
-  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen,
-    Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
+  font-family: 'Raleway', sans-serif;
   background-color: #ffffff; 
-  color: #333; /* Color del texto para contraste */
+  color: var(--color-brown-dark); /* Asegura un color de texto consistente */
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  font-size: 16px; /* Tamaño base reducido ligeramente */
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 a {
+  font-size: 1rem; /* Tamaño consistente con los párrafos */
   color: inherit;
   text-decoration: none;
 }
@@ -26,4 +48,106 @@ a {
   html {
     color-scheme: dark;
   }
+}
+
+section {
+    padding: 80px 20px;
+    text-align: center;
+    position: relative;
+}
+
+h1 {
+    font-size: 2.5rem; /* Antes: 3rem */
+    font-weight: 700;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 2rem; /* Antes: 2.5rem */
+    font-weight: 600;
+    margin-bottom: 20px;
+    line-height: 1.3;
+    color: var(--color-green-dark);
+}
+
+h3 {
+    font-size: 1.5rem; /* Antes: 1.6rem */
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: var(--color-green-medium);
+}
+
+p {
+    font-size: 1rem; /* Antes: 1.2rem */
+    line-height: 1.6; /* Ajustado para mayor legibilidad */
+    color: var(--color-brown-dark);
+    margin-bottom: 30px; /* Antes: 40px */
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    background: var(--color-white);
+    border-radius: 12px;
+    box-shadow: 0 4px 10px var(--color-shadow);
+    padding: 30px;
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px var(--color-shadow-hover);
+}
+
+.card h3 {
+    font-size: 1.4rem; /* Antes: 1.5rem */
+    margin-bottom: 10px; /* Ajustado para mayor compacidad */
+    color: var(--color-green-medium);
+}
+
+.card p {
+    font-size: 0.95rem; /* Antes: 1rem */
+    line-height: 1.5; /* Ajustado para mayor legibilidad */
+    color: var(--color-brown-dark);
+}
+
+button,
+.cta {
+    font-size: 1rem; /* Antes: 1.2rem */
+    padding: 12px 24px; /* Ajustado para un diseño más compacto */
+    background-color: var(--color-green-medium);
+    color: var(--color-white);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover,
+.cta:hover {
+    background-color: var(--color-green-dark);
+}
+
+.wave {
+    position: absolute;
+    bottom: -20px;
+    left: 0;
+    width: 100%;
+    height: 80px; /* Antes: 100px */
+    overflow: hidden;
+    line-height: 0;
+}
+
+.wave svg {
+    display: block;
+    width: 100%;
+    height: 100%;
 }
