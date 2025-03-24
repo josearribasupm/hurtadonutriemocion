@@ -15,8 +15,7 @@
 /* Ajustes para pantallas pequeñas */
 @media (max-width: 768px) {
     .container {
-        text-align: left; /* Alinea el contenido a la izquierda */
-        padding: 60px 170px 60px 20px; /* Mantén el padding superior e inferior */
+        background-image: none; /* Oculta la imagen de fondo */
     }
 }
 
