@@ -16,8 +16,7 @@
 @media (max-width: 768px) {
     .container {
         text-align: left; /* Alinea el contenido a la izquierda */
-        padding: 60px 20px 60px 20px; /* Mantén el padding superior e inferior */
-        margin-right: 150px; /* Añade un margen a la derecha para evitar que el contenido se pise con la imagen */
+        padding: 60px 170px 60px 20px; /* Mantén el padding superior e inferior */
     }
 }
 
