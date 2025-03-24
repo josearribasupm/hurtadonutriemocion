@@ -1,7 +1,8 @@
 .certificates {
-    background-color: var(--color-green-light); /* Fondo verde claro */
-    padding: 80px 20px;
+    background-color: var(--color-white); /* Fondo blanco */
+    padding: 50px 20px;
     text-align: center;
+    color: var(--color-green-dark); /* Verde oscuro */
 }
 
 .container {
@@ -24,7 +25,7 @@
 }
 
 .swiper {
-    padding: 20px 0;
+    padding-bottom: 40px; /* Añade espacio debajo del carrusel para separar los puntos */
 }
 
 .slide {
@@ -37,11 +38,22 @@
     width: 100%;
     max-width: 300px;
     border-radius: 8px;
-    box-shadow: 0 4px 10px var(--color-shadow); /* Sombra suave */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Sombra suave */
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .image:hover {
     transform: scale(1.05); /* Efecto de zoom al pasar el cursor */
-    box-shadow: 0 8px 15px var(--color-shadow-hover); /* Sombra más intensa */
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2); /* Sombra más intensa */
+}
+
+/* Personalización de los puntos del carrusel */
+.swiper-pagination-bullet {
+    background-color: var(--color-green-dark); /* Cambia el color de los puntos a verde oscuro */
+    opacity: 0.6; /* Puntos menos opacos por defecto */
+    transition: opacity 0.3s ease;
+}
+
+.swiper-pagination-bullet-active {
+    opacity: 1; /* Puntos activos completamente visibles */
 }

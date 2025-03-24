@@ -1,49 +1,49 @@
 .hero {
-    background: var(--color-green-light); /* Fondo unificado con el Header */
-    color: var(--color-green-dark);
+    background: linear-gradient(90deg, #a8d5ba, #f5e9c0); /* Degradado verde claro a amarillo claro */
+    color: var(--color-green-dark); /* Texto verde oscuro */
     min-height: 60vh; /* Aumenta la altura para que se vea más integrado */
     display: flex;
     align-items: center;
     justify-content: center;
     text-align: center;
-    padding: 60px 20px; /* Más espacio para mayor elegancia */
+    padding: 80px 20px; /* Espaciado interno */
     position: relative; /* Necesario para la onda */
 }
 
 .content {
     max-width: 800px;
+    margin: 0 auto;
 }
 
 .hero h1 {
-    font-size: 3rem;
+    font-size: 2.5rem;
     margin-bottom: 20px;
     font-weight: bold;
     color: var(--color-green-dark); /* Asegura consistencia con el Header */
 }
 
 .hero p {
-    font-size: 1.5rem;
+    font-size: 1.2rem;
     margin-bottom: 30px;
     line-height: 1.6;
     color: var(--color-brown-dark); /* Marrón oscuro para contraste */
 }
 
-.hero .cta {
+.cta {
     display: inline-block;
     padding: 15px 30px;
-    background-color: var(--color-green-medium);
-    color: var(--color-white);
+    background-color: var(--color-green-medium); /* Botón verde medio */
+    color: var(--color-white); /* Texto blanco */
     text-decoration: none;
     border-radius: 5px;
     font-size: 1.2rem;
     transition: background-color 0.3s ease;
 }
 
-.hero .cta:hover {
-    background-color: var(--color-green-dark);
+.cta:hover {
+    background-color: var(--color-green-dark); /* Botón más oscuro al pasar el cursor */
 }
 
-/* Onda para conectar con la siguiente sección */
 .wave {
     position: absolute;
     bottom: 0;

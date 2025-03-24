@@ -1,6 +1,6 @@
 .header {
     background: 
-        url('/images/4140D880-2BD2-45E4-B03C-AEFE504DF9E5.png') no-repeat left center, /* Imagen a la izquierda */
+        url('/images/background.png') no-repeat left center, /* Imagen a la izquierda */
         linear-gradient(90deg, #a8d5ba, #f5e9c0); /* Degradado verde claro a amarillo claro */
     background-size: auto 100%; /* Ajusta la altura de la imagen al 100% del header */
     color: var(--color-green-dark);
