@@ -1,15 +1,22 @@
 .header {
-    background: var(--color-green-light); /* Fondo igual al Hero */
+    background: 
+        url('/images/4140D880-2BD2-45E4-B03C-AEFE504DF9E5.png') no-repeat left center, /* Imagen a la izquierda */
+        linear-gradient(90deg, #a8d5ba, #f5e9c0); /* Degradado verde claro a amarillo claro */
+    background-size: auto 100%; /* Ajusta la altura de la imagen al 100% del header */
     color: var(--color-green-dark);
     padding: 20px;
     display: flex;
     align-items: center;
     justify-content: space-between;
     box-shadow: 0 2px 4px var(--color-shadow); /* Sombra sutil */
+    position: relative; /* Asegura que los elementos hijos se posicionen correctamente */
 }
 
 .logo {
-  width: 100%; /* Ocupa el 100% del ancho del contenedor */
-  max-width: 300px; /* Tamaño máximo opcional */
-  height: auto; /* Ajusta la altura automáticamente */
+    position: relative; /* Asegura que el logo esté por encima del fondo */
+    z-index: 1; /* Coloca el logo por encima del fondo */
+    width: 30%; /* Reduce el tamaño del logo en un 30% */
+    max-width: 210px; /* Ajusta el tamaño máximo del logo */
+    height: auto; /* Mantiene la proporción del logo */
+    transform: translate(80px, -20px); /* Combina el desplazamiento horizontal y vertical */
 }
