@@ -27,7 +27,7 @@
 
 .grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Diseño flexible */
+    grid-template-columns: repeat(3, 1fr); /* Tres columnas por fila */
     gap: 20px;
     margin-top: 40px;
     max-width: 1200px;
@@ -64,6 +64,13 @@
 .card:nth-child(5) {
     grid-column: span 1; /* Cada tarjeta ocupa una columna */
     grid-row: 2; /* Ambas tarjetas se colocan en la segunda fila */
+}
+
+.card:last-child {
+    background-color: var(--color-green-light); /* Fondo verde claro */
+    color: var(--color-white); /* Texto blanco */
+    font-weight: bold; /* Resalta el texto */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* Sombra más intensa */
 }
 
 .wave {
@@ -110,7 +117,7 @@
 /* Ajustes para pantallas medianas */
 @media (max-width: 1024px) {
     .grid {
-        grid-template-columns: repeat(2, 1fr); /* Dos columnas en pantallas medianas */
+        grid-template-columns: repeat(2, 1fr); /* Dos columnas por fila en pantallas medianas */
         gap: 20px;
     }
 }

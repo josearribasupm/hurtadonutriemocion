@@ -13,8 +13,8 @@ const CertificatesSection: React.FC = () => {
         '/files/DIPLOMAS_page-0003.jpg',
         '/files/DIPLOMAS_page-0004.jpg',
         '/files/DIPLOMAS_page-0005.jpg',
-        '/files/DIPLOMAS_page-0005.jpg',
-    ]; // Rutas de las imágenes de los certificados
+        '/files/DIPLOMAS_page-0006.jpg',
+    ];
 
     return (
         <section id="certificates" className={styles.certificates}>

@@ -32,6 +32,13 @@ const ServicesSection: React.FC = () => {
                         <h3>Un Día Libre</h3>
                         <p>Disfruta de un día libre a la semana sin preocuparte por romper el proceso.</p>
                     </div>
+                    <div className={styles.card}>
+                        <h3>Precios Accesibles</h3>
+                        <p>
+                            Ofrezco tarifas competitivas para que cuidar de tu salud y bienestar esté al alcance de todos. 
+                            ¡Invertir en ti nunca fue tan fácil!
+                        </p>
+                    </div>
                 </div>
             </div>
             <div className={styles.wave}>
