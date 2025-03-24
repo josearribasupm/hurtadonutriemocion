@@ -1,5 +1,6 @@
 .container {
-    max-width: 1440px; /* Ancho máximo del contenido */
+    max-width: 1440px; 
+    margin: 0 auto; /* Ancho máximo del contenido */
     text-align: center;
     background-color: #ffffff; /* Fondo blanco */
     padding: 60px 20px;
