@@ -6,8 +6,6 @@
     padding: 60px 20px;
     color: #1b5e20; /* Verde oscuro */
     position: relative;
-    border-radius: 8px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
     background-image: url('/images/maria-jose-hurtado.png'); /* Ruta de la imagen */
     background-repeat: no-repeat; /* Evita que la imagen se repita */
     background-position: right bottom; /* Posiciona la imagen en la esquina inferior derecha */
