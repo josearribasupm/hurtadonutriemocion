@@ -12,6 +12,15 @@
     background-size: 200px; /* Ajusta el tamaño de la imagen */
 }
 
+/* Ajustes para pantallas pequeñas */
+@media (max-width: 768px) {
+    .container {
+        text-align: left; /* Alinea el contenido a la izquierda */
+        padding: 60px 20px 60px 20px; /* Mantén el padding superior e inferior */
+        margin-right: 150px; /* Añade un margen a la derecha para evitar que el contenido se pise con la imagen */
+    }
+}
+
 .container h1 {
     margin: 10px 0;
     font-size: 2.5rem;
