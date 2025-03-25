@@ -16,6 +16,7 @@
     --color-yellow-light: #fffde7; /* Amarillo claro */
     --color-brown-dark: #4e342e; /* Marrón oscuro */
     --color-white: #ffffff; /* Blanco */
+    --color-black: #000000; /* Negro */
     --color-gray-light: #f5f5f5; /* Gris claro */
     --color-shadow: rgba(0, 0, 0, 0.1); /* Sombra suave */
     --color-shadow-hover: rgba(0, 0, 0, 0.2); /* Sombra al pasar el cursor */
@@ -27,7 +28,7 @@ body {
   overflow-x: hidden;
   font-family: 'Raleway', sans-serif;
   background-color: #ffffff; 
-  color: var(--color-brown-dark); /* Asegura un color de texto consistente */
+  color: var(--color-black); /* Asegura un color de texto consistente */
   margin: 0;
   padding: 0;
   line-height: 1.6;
@@ -81,7 +82,7 @@ h3 {
 p {
     font-size: 1rem; /* Antes: 1.2rem */
     line-height: 1.6; /* Ajustado para mayor legibilidad */
-    color: var(--color-brown-dark);
+    color: var(--color-black);
     margin-bottom: 30px; /* Antes: 40px */
 }
 
@@ -116,7 +117,7 @@ p {
 .card p {
     font-size: 0.95rem; /* Antes: 1rem */
     line-height: 1.5; /* Ajustado para mayor legibilidad */
-    color: var(--color-brown-dark);
+    color: var(--color-black);
 }
 
 button,

@@ -21,7 +21,6 @@ const testimonials = [
 const TestimonialsSection: React.FC = () => {
     return (
         <section className={styles.testimonials}>
-            <h2 className={styles.title}>Testimonios</h2>
             <p className={styles.description}>
                 Descubre por qué nuestros clientes me recomiendan. Sus opiniones hablan por sí solas. Únete a ellos y
                 experimenta lo que te ofrezco para lograr tus objetivos.

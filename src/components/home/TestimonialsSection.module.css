@@ -1,6 +1,6 @@
 .testimonials {
     background: linear-gradient(180deg, var(--color-green-light) 0%, var(--color-yellow-light) 70%);
-    padding: 50px 20px;
+    padding: 60px 20px;
     text-align: center;
     color: var(--color-green-medium); /* Verde medio */
 }
@@ -18,9 +18,10 @@
 .description {
     font-size: 1.2rem;
     margin-bottom: 60px;
-    color: var(--color-brown-dark); /* Marrón oscuro */
+    color: var(--color-green-medium);
     max-width: 800px;
     margin: 0 auto;
+    font-weight: 600;
 }
 
 .grid {
@@ -53,7 +54,7 @@
 .card p {
     font-size: 1rem;
     line-height: 1.6;
-    color: var(--color-brown-dark); /* Marrón oscuro */
+    color: var(--color-black); /* Marrón oscuro */
     margin-bottom: 20px; /* Agrega margen entre la descripción y el nombre */
 }
 

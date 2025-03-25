@@ -26,7 +26,7 @@
     font-size: 1.2rem;
     margin-bottom: 30px;
     line-height: 1.6;
-    color: var(--color-brown-dark); /* Marrón oscuro para contraste */
+    color: var(--color-black); /* Marrón oscuro para contraste */
 }
 
 .cta {
