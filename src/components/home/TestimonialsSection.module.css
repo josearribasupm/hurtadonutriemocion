@@ -1,8 +1,8 @@
 .testimonials {
-    background-color: var(--color-green-light); /* Fondo verde claro */
+    background: linear-gradient(180deg, var(--color-green-light) 0%, var(--color-yellow-light) 70%);
     padding: 50px 20px;
     text-align: center;
-    color: var(--color-green-dark); /* Verde oscuro */
+    color: var(--color-green-medium); /* Verde medio */
 }
 
 .testimonials .wave svg path {
@@ -12,7 +12,7 @@
 .title {
     font-size: 2rem;
     margin-bottom: 20px;
-    color: var(--color-green-dark); /* Verde oscuro */
+    color: var(--color-green-medium); /* Verde medio */
 }
 
 .description {
@@ -60,7 +60,7 @@
 .card h4 {
     font-size: 1.1rem;
     font-weight: bold;
-    color: var(--color-green-dark); /* Verde oscuro */
+    color: var(--color-green-medium); /* Verde medio */
     margin-top: auto; /* Empuja el nombre hacia la parte inferior */
     text-align: left; /* Asegura que el nombre esté alineado a la izquierda */
 }

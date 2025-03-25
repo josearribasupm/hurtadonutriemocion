@@ -1,12 +1,12 @@
 .hero {
     background: linear-gradient(90deg, #a8d5ba, #f5e9c0); /* Degradado verde claro a amarillo claro */
     color: var(--color-green-dark); /* Texto verde oscuro */
-    min-height: 60vh; /* Aumenta la altura para que se vea más integrado */
+    min-height: 40vh; /* Aumenta la altura para que se vea más integrado */
     display: flex;
     align-items: center;
     justify-content: center;
     text-align: center;
-    padding: 80px 20px; /* Espaciado interno */
+    padding: 20px 20px 80px 20px; /* Espaciado interno */
     position: relative; /* Necesario para la onda */
 }
 
