@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "NEXT_PUBLIC_IS_DEV=true next dev",
+    "build": "NEXT_PUBLIC_IS_DEV=false next build",
     "start": "next start",
-    "export": "next build && next export",
+    "export": "npm run build && next export",
     "deploy": "npm run export",
     "nojekyll": "mkdir -p docs && touch docs/.nojekyll"
   },
