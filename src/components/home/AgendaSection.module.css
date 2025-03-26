@@ -75,3 +75,30 @@
     text-transform: uppercase; /* Texto en mayúsculas */
     letter-spacing: 1px; /* Espaciado entre letras */
 }
+
+.phone {
+    font-size: 1.2rem; /* Tamaño de fuente ligeramente más grande */
+    font-weight: bold; /* Resalta el texto */
+    color: var(--color-green-medium); /* Verde medio */
+    margin-bottom: 20px; /* Espaciado inferior */
+    display: flex; /* Alinea el icono y el texto horizontalmente */
+    align-items: center; /* Centra verticalmente el icono y el texto */
+    justify-content: center; /* Centra horizontalmente el contenido */
+    gap: 10px; /* Espaciado entre el icono y el texto */
+    text-align: center; /* Asegura que el texto esté centrado */
+}
+
+.phone a {
+    text-decoration: none; /* Elimina el subrayado del enlace */
+    color: var(--color-green-dark); /* Verde oscuro */
+    transition: color 0.3s ease; /* Transición suave al pasar el cursor */
+}
+
+.phone a:hover {
+    color: var(--color-green-medium); /* Cambia el color al pasar el cursor */
+}
+
+.icon {
+    color: var(--color-green-medium); /* Verde medio */
+    font-size: 1.5rem; /* Tamaño del icono */
+}
