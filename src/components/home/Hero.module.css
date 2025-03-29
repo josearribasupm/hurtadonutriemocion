@@ -29,6 +29,18 @@
     color: var(--color-black); /* Marrón oscuro para contraste */
 }
 
+/* Ajustes para pantallas pequeñas */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 1.8rem;
+   }
+    
+    .hero p {
+        font-size: 1rem;
+        margin-bottom: 20px;
+    }
+}
+
 .cta {
     display: inline-block;
     padding: 15px 30px;
@@ -64,6 +76,8 @@
 /* Ajustes para pantallas móviles */
 @media (max-width: 768px) {
     .cta {
-        margin-bottom: 40px; /* Aumenta el margen inferior en móviles */
+        padding: 10px 20px;
+        font-size: 1rem;
+        margin-bottom: 10px; /* Margen inferior predeterminado */
     }
 }

@@ -12,13 +12,6 @@
     background-size: 200px; /* Ajusta el tamaño de la imagen */
 }
 
-/* Ajustes para pantallas pequeñas */
-@media (max-width: 768px) {
-    .container {
-        background-image: none; /* Oculta la imagen de fondo */
-    }
-}
-
 .container h1 {
     margin: 10px 0;
     font-size: 2.5rem;
@@ -30,6 +23,21 @@
     font-weight: bold;
     margin-bottom: 10px;
     color: #388e3c; /* Verde medio */
+}
+
+/* Ajustes para pantallas pequeñas */
+@media (max-width: 768px) {
+    .container {
+        background-image: none; /* Oculta la imagen de fondo */
+    }
+
+    .container h1 {
+        font-size: 1.8rem;
+    }
+    
+    .container h2 {
+        font-size: 1rem;
+    }
 }
 
 .container .divider {

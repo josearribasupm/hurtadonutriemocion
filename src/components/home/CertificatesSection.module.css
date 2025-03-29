@@ -32,6 +32,16 @@
     color: var(--color-black); /* Marrón oscuro */
 }
 
+@media (max-width: 768px) {
+    .title {
+        font-size: 1.8rem;
+    }
+    
+    .description {
+        font-size: 1rem;
+    }
+}
+
 .swiper {
     padding-bottom: 40px; /* Añade espacio debajo del carrusel para separar los puntos */
 }

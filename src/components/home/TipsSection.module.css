@@ -33,6 +33,13 @@
     /*animation: fadeText 5s ease-in-out infinite;*/ /* Nueva animación para el texto */
 }
 
+/* Ajustes para pantallas pequeñas */
+@media (max-width: 768px) {
+    .tip {
+        font-size: 1rem; /* Tamaño de fuente reducido */
+   }
+}
+
 /* Comentado el efecto de giro */
 @keyframes rotateAndPause {
     0% {
