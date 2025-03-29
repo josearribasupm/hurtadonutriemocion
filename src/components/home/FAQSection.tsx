@@ -20,10 +20,6 @@ const FAQSection: React.FC = () => {
             answer: 'Tendrás acceso a soporte por correo electrónico o WhatsApp para resolver dudas rápidas o recibir motivación adicional.',
         },
         {
-            question: '¿Es necesario tener experiencia previa en nutrición o bienestar?',
-            answer: 'No, mis servicios están diseñados para personas de todos los niveles, desde principiantes hasta aquellos con experiencia previa.',
-        },
-        {
             question: '¿Los planes incluyen recetas personalizadas?',
             answer: 'Sí, los planes incluyen menús y recetas adaptados a tus gustos, necesidades y objetivos.',
         },

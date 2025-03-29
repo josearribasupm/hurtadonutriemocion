@@ -6,9 +6,9 @@
     padding: 20px 20px;
     color: #1b5e20; /* Verde oscuro */
     position: relative;
-    background-image: url('/images/maria-jose-hurtado.png'); /* Ruta de la imagen */
+    background-image: url('/images/maria-jose-hurtado-moyano.png'); /* Ruta de la imagen */
     background-repeat: no-repeat; /* Evita que la imagen se repita */
-    background-position: right bottom; /* Posiciona la imagen en la esquina inferior derecha */
+    background-position: right top; /* Posiciona la imagen en la esquina inferior derecha */
     background-size: 200px; /* Ajusta el tamaño de la imagen */
 }
 
@@ -33,7 +33,7 @@
 }
 
 .container .divider {
-    width: 70%;
+    width: 60%;
     height: 2px;
     background-color: #43a047; /* Verde */
     margin: 20px auto;
@@ -49,7 +49,7 @@
 
 .container .quote {
     font-style: italic;
-    font-size: 1.2rem;
+    font-size: 1rem;
     margin-top: 30px;
     color: #455a64; /* Gris azulado */
     line-height: 1.6;
