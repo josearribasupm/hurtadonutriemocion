@@ -84,6 +84,12 @@
     letter-spacing: 1px; /* Espaciado entre letras */
 }
 
+@media (max-width: 768px) {
+    .tag {
+        display: none;
+    }
+}
+
 .phone {
     font-size: 1.2rem; /* Tamaño de fuente ligeramente más grande */
     font-weight: bold; /* Resalta el texto */

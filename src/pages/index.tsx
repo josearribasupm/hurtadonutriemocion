@@ -17,10 +17,10 @@ const Home: React.FC = () => {
             <AgendaSection />
             <ServicesSection />
             <ContactSection />
-            <TipsSection />
             <CertificatesSection useAltBackground={true} />
             <FAQSection />
             <LegalNoticeSection />
+            <TipsSection />
         </Layout>
     );
 };

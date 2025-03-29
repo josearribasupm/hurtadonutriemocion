@@ -1,43 +1,63 @@
 .tips {
-    background: linear-gradient(135deg, var(--color-green-dark) 0%, var(--color-green-light) 100%);
-    padding: 20px 20px;
-    text-align: center;
+    position: fixed; /* Fija el módulo en la pantalla */
+    bottom: 20px; /* Separación desde la parte inferior */
+    right: 20px; /* Separación desde la parte derecha */
+    z-index: 1000; /* Asegura que esté por encima de otros elementos */
+    background: linear-gradient(135deg, var(--color-green-dark) 0%, var(--color-green-medium) 100%);
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Sombra para destacar */
+    width: 300px; /* Ancho del módulo */
+    height: auto; /* Ajusta la altura automáticamente */
     color: var(--color-white);
-    position: relative;
     overflow: hidden;
+    transition: all 0.3s ease; /* Transición suave para cambios de tamaño */
 }
 
 .tipContainer {
     background: url('/images/background-tips.png') no-repeat left center; /* Imagen alineada a la izquierda */
-    background-size: 300px 300px; /* Tamaño del fondo ajustado a 300x300 */
+    background-size: 110px 110px; /* Tamaño del fondo ajustado a 300x300 */
     color: var(--color-green-dark); /* Texto en verde oscuro para contraste */
-    padding: 40px;
+    padding: 20px;
     border-radius: 12px;
-    /*box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);*/
     display: flex;
     justify-content: center; /* Centra el contenido horizontalmente */
     align-items: center; /* Centra el contenido verticalmente */
-    width: 400px; /* Ancho del contenedor */
-    height: 300px; /* Alto del contenedor */
+    width: 100%; /* Ajusta al ancho del contenedor */
+    height: auto;
     margin: 0 auto;
-    /* animation: rotateAndPause 5s ease-in-out infinite; */ /* Efecto de giro comentado */
 }
 
 .tip {
-    font-size: 1.5rem; /* Tamaño de fuente reducido */
+    padding-top: 20px; /* Espacio superior */
+    font-size: 0.8rem; /* Tamaño de fuente reducido */
     font-style: italic;
-    font-weight: bold;
     text-align: right;
     line-height: 1.4;
     color: #ffffff;
-    /*animation: fadeText 5s ease-in-out infinite;*/ /* Nueva animación para el texto */
 }
 
 /* Ajustes para pantallas pequeñas */
 @media (max-width: 768px) {
+    .tipContainer {
+        background: none;
+        padding: 10px;
+    }
+    .tips {
+        bottom: 0; /* Posiciona el módulo en la parte inferior */
+        right: 0; /* Asegura que ocupe todo el ancho */
+        width: 100%; /* Ocupa todo el ancho de la pantalla */
+        border-radius: 0; /* Elimina los bordes redondeados */
+        padding: 10px; /* Ajusta el relleno */
+        max-height: 60px; /* Limita la altura máxima */
+        overflow-y: auto; /* Permite desplazamiento si el contenido excede la altura */
+    }
+
     .tip {
-        font-size: 1rem; /* Tamaño de fuente reducido */
-   }
+        font-size: 0.8rem; /* Aumenta ligeramente el tamaño del texto */
+        text-align: center; /* Centra el texto */
+        padding: 0;;
+    }
 }
 
 /* Comentado el efecto de giro */
