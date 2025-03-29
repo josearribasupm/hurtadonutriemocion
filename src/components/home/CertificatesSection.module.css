@@ -1,8 +1,16 @@
 .certificates {
     background-color: var(--color-white); /* Fondo blanco */
-    padding: 50px 20px;
+    padding: 60px 20px;
     text-align: center;
     color: var(--color-green-dark); /* Verde oscuro */
+}
+
+/* Nuevo fondo */
+.certificatesAlt {
+    background: linear-gradient(135deg, var(--color-green-light) 0%, var(--color-yellow-light) 100%);
+    padding: 60px 20px;
+    text-align: center;
+    color: var(--color-white); /* Cambia el color del texto si es necesario */
 }
 
 .container {

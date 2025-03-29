@@ -11,13 +11,21 @@ const ServicesSection: React.FC = () => {
                 </p>
                 <div className={styles.grid}>
                     <div className={styles.card}>
-                        <h3>Apoyo constante</h3>
-                        <p>Estaremos en contacto cada 2 semanas para evaluar tu progreso.</p>
+                        <h3>Cerca de ti</h3>
+                        <p>
+                            Estaré contigo en cada paso del camino, ofreciéndote apoyo constante y revisiones quincenales para resolver tus dudas.
+                        </p>
                     </div>
                     <div className={styles.card}>
-                        <h3>Flexibilidad</h3>
+                        <h3>Adaptado a tu ritmo</h3>
                         <p>
-                            Nos reuniremos de forma sencilla mediante llamada o videollamada, adaptándonos a tu horario.
+                            Nos reuniremos mediante llamada o videollamada, ajustándonos a tus horarios y necesidades.
+                        </p>
+                    </div>
+                    <div className={styles.card}>
+                        <h3>Educación nutricional</h3>
+                        <p>
+                            Aprenderás a tomar decisiones saludables y sostenibles, entendiendo cómo mejorar tu alimentación de forma práctica.
                         </p>
                     </div>
                     <div className={styles.card}>
@@ -25,14 +33,15 @@ const ServicesSection: React.FC = () => {
                         <p>Te proporcionaré menús con alimentos fáciles de conseguir y preparar.</p>
                     </div>
                     <div className={styles.card}>
-                        <h3>Día libre</h3>
-                        <p>Disfruta de un día libre a la semana sin preocuparte por romper el proceso.</p>
+                        <h3>Seguimiento personalizado</h3>
+                        <p>
+                            Recibirás un plan adaptado a tus necesidades y objetivos, con ajustes constantes para garantizar tu éxito.
+                        </p>
                     </div>
                     <div className={styles.card}>
-                        <h3>Súper precio</h3>
+                        <h3>Accesible para todos</h3>
                         <p>
-                            Ofrezco una tarifa asequible para que cuidar de tu salud y bienestar. 
-                            <br/>¡Invertir en ti nunca fue tan fácil!
+                            Cuidar de tu salud y bienestar nunca fue tan fácil. Ofrezco precios asequibles para que invertir en ti sea siempre una opción.
                         </p>
                     </div>
                 </div>

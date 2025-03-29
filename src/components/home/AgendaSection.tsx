@@ -1,5 +1,5 @@
 import React from 'react';
-import { FaPhoneAlt } from 'react-icons/fa'; // Importa el icono
+import { FaPhoneAlt, FaLink } from 'react-icons/fa'; // Importa los iconos
 import styles from './AgendaSection.module.css';
 
 const AgendaSection: React.FC = () => {
@@ -7,7 +7,11 @@ const AgendaSection: React.FC = () => {
         <div className={styles.container}>
             <span className={styles.tag}>Agenda Abierta</span> {/* Nueva etiqueta */}
             <h1>María Jose Hurtado</h1>
-            <h2>Coach Nutricional y Emocional</h2>
+            <a href="#certificates" className={styles.link}>
+                <h2>
+                    Coach Nutricional y Emocional <FaLink className={styles.linkIcon} />
+                </h2>
+            </a>
             {/* Teléfono */}
             <p className={styles.phone}>
                 <FaPhoneAlt className={styles.icon} /> {/* Icono de teléfono */}
@@ -17,9 +21,6 @@ const AgendaSection: React.FC = () => {
             <p className={styles.quote}>
                 "Te ayudaré a conseguir tu meta. Contacta conmigo sin ningún compromiso para obtener más información."
             </p>
-            <a href="#certificates" className={styles.infoLink}>
-                Más información
-            </a>
         </div>
     );
 };

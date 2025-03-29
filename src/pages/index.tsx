@@ -6,17 +6,20 @@ import TestimonialsSection from '../components/home/TestimonialsSection';
 import ContactSection from '../components/home/ContactSection';
 import AgendaSection from '../components/home/AgendaSection';
 import LegalNoticeSection from '../components/home/LegalNoticeSection';
-import CertificatesSection from '../components/home/CertificatesSection'; // Importa el nuevo componente
+import CertificatesSection from '../components/home/CertificatesSection';
+import FAQSection from '../components/home/FAQSection';
+import TipsSection from '../components/home/TipsSection'; // Importa el nuevo componente
 
 const Home: React.FC = () => {
     return (
         <Layout>
             <Hero />
             <AgendaSection />
-            <ServicesSection /> 
+            <ServicesSection />
             <ContactSection />
-            <TestimonialsSection />
-            <CertificatesSection />
+            <TipsSection />
+            <CertificatesSection useAltBackground={true} />
+            <FAQSection />
             <LegalNoticeSection />
         </Layout>
     );

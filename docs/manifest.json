@@ -1,0 +1,21 @@
+{
+  "name": "hurtadonutriemocion.com",
+  "short_name": "Nutriemocion",
+  "description": "María José Hurtado Moyano: Coach Nutricional y Emocional - Getafe (Madrid)",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4caf50",
+  "icons": [
+    {
+      "src": "/images/hurtadonutriemocion.png",
+      "sizes": "500x500",
+      "type": "image/png"
+    },
+    {
+      "src": "/images/hurtado-nutriemocion.jpg",
+      "sizes": "500x500",
+      "type": "image/png"
+    }
+  ]
+}

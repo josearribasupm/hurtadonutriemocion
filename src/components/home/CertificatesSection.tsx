@@ -6,7 +6,11 @@ import 'swiper/css/pagination';
 import styles from './CertificatesSection.module.css';
 import { Navigation, Pagination } from 'swiper/modules';
 
-const CertificatesSection: React.FC = () => {
+interface CertificatesSectionProps {
+    useAltBackground?: boolean; // Prop para alternar el fondo
+}
+
+const CertificatesSection: React.FC<CertificatesSectionProps> = ({ useAltBackground }) => {
     const certificates = [
         '/files/DIPLOMAS_page-0001.jpg',
         '/files/DIPLOMAS_page-0002.jpg',
@@ -17,7 +21,10 @@ const CertificatesSection: React.FC = () => {
     ];
 
     return (
-        <section id="certificates" className={styles.certificates}>
+        <section
+            id="certificates"
+            className={useAltBackground ? styles.certificatesAlt : styles.certificates}
+        >
             <div className={styles.container}>
                 <h2 className={styles.title}>Mis certificados y formación</h2>
                 <p className={styles.description}>

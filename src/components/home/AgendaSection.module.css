@@ -102,3 +102,21 @@
     color: var(--color-green-medium); /* Verde medio */
     font-size: 1.5rem; /* Tamaño del icono */
 }
+
+.link {
+    text-decoration: none; /* Elimina el subrayado del enlace */
+    color: var(--color-green-dark); /* Color del texto */
+    display: inline-flex; /* Alinea el texto y el icono horizontalmente */
+    align-items: center; /* Centra verticalmente el texto y el icono */
+    gap: 8px; /* Espaciado entre el texto y el icono */
+    transition: color 0.3s ease; /* Transición suave al pasar el cursor */
+}
+
+.link:hover {
+    color: var(--color-green-medium); /* Cambia el color al pasar el cursor */
+}
+
+.linkIcon {
+    font-size: 1rem; /* Tamaño del icono */
+    color: inherit; /* Hereda el color del enlace */
+}

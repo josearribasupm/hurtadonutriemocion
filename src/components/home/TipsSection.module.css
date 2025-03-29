@@ -1,0 +1,73 @@
+.tips {
+    background: linear-gradient(135deg, var(--color-green-dark) 0%, var(--color-green-light) 100%);
+    padding: 20px 20px;
+    text-align: center;
+    color: var(--color-white);
+    position: relative;
+    overflow: hidden;
+}
+
+.tipContainer {
+    background: url('/images/background-tips.png') no-repeat left center; /* Imagen alineada a la izquierda */
+    background-size: 300px 300px; /* Tamaño del fondo ajustado a 300x300 */
+    color: var(--color-green-dark); /* Texto en verde oscuro para contraste */
+    padding: 40px;
+    border-radius: 12px;
+    /*box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);*/
+    display: flex;
+    justify-content: center; /* Centra el contenido horizontalmente */
+    align-items: center; /* Centra el contenido verticalmente */
+    width: 400px; /* Ancho del contenedor */
+    height: 300px; /* Alto del contenedor */
+    margin: 0 auto;
+    /* animation: rotateAndPause 5s ease-in-out infinite; */ /* Efecto de giro comentado */
+}
+
+.tip {
+    font-size: 1.5rem; /* Tamaño de fuente reducido */
+    font-style: italic;
+    font-weight: bold;
+    text-align: right;
+    line-height: 1.4;
+    color: #ffffff;
+    /*animation: fadeText 5s ease-in-out infinite;*/ /* Nueva animación para el texto */
+}
+
+/* Comentado el efecto de giro */
+@keyframes rotateAndPause {
+    0% {
+        transform: rotate(0deg); /* Comienza en la posición inicial */
+    }
+    10% {
+        transform: rotate(-360deg); /* Gira rápidamente hacia la izquierda */
+    }
+    100% {
+        transform: rotate(-360deg); /* Permanece quieto durante el resto del tiempo */
+    }
+}
+
+@keyframes fadeText {
+    0% {
+        opacity: 1; /* Texto completamente visible */
+    }
+    80% {
+        opacity: 1; /* Mantiene el texto visible durante la mayor parte del tiempo */
+    }
+    100% {
+        opacity: 0; /* Texto desaparece al final del ciclo */
+    }
+}
+
+.title {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
