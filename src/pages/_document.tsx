@@ -1,6 +1,6 @@
 import { Html, Head, Main, NextScript } from 'next/document';
 
-const Document = () => {
+export default function Document() {
     return (
         <Html lang="es">
             <Head>
@@ -13,6 +13,19 @@ const Document = () => {
                     name="description"
                     content="María José Hurtado Moyano: Coach Nutricional y Emocional - Getafe (Madrid)"
                 />
+                {/* Google Tag Manager */}
+                <script async src="https://www.googletagmanager.com/gtag/js?id=G-5ZX447WN6Y"></script>
+                <script
+                    dangerouslySetInnerHTML={{
+                        __html: `
+                            window.dataLayer = window.dataLayer || [];
+                            function gtag(){dataLayer.push(arguments);}
+                            gtag('js', new Date());
+                            gtag('config', 'G-5ZX447WN6Y');
+                        `,
+                    }}
+                />
+                {/* Fin de Google Tag Manager */}
             </Head>
             <body>
                 <Main />
@@ -20,6 +33,4 @@ const Document = () => {
             </body>
         </Html>
     );
-};
-
-export default Document;
+}
