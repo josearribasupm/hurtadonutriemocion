@@ -37,6 +37,22 @@
     color: #ffffff;
 }
 
+.closeButton {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background: none;
+    border: none;
+    color: var(--color-white);
+    font-size: 1.2rem;
+    cursor: pointer;
+    z-index: 1001; /* Asegura que esté por encima del contenido */
+}
+
+.closeButton:hover {
+    color: var(--color-green-light); /* Cambia el color al pasar el cursor */
+}
+
 /* Ajustes para pantallas pequeñas */
 @media (max-width: 768px) {
     .tipContainer {
