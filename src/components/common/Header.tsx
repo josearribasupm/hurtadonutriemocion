@@ -10,8 +10,8 @@ const Header: React.FC = () => {
                     src="/images/logo.png" // Cambia esta ruta al logotipo que tengas en la carpeta `public/images`
                     alt="hurtadonutriemocion.com"
                     layout="responsive" // Ajusta la imagen proporcionalmente
-                    width={260} // Relación de aspecto (puedes ajustar según el diseño)
-                    height={121}
+                    width={80} // Relación de aspecto (puedes ajustar según el diseño)
+                    height={80}
                 />
             </div>
         </header>
