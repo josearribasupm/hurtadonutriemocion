@@ -8,7 +8,7 @@ const Hero: React.FC = () => {
                 <h1>Mejora tu bienestar de forma sencilla</h1>
                 <p>Alcanza tu equilibrio físico y emocional con un enfoque práctico y accesible.</p>
                 <a
-                    href="https://api.whatsapp.com/send/?phone=34649560080&text&type=phone_number&app_absent=0"
+                    href="https://wa.me/34649560080?text=Hola%20María%20José,%20me%20gustaría%20pedir%20una%20cita."
                     className={styles.cta}
                     target="_blank"
                     rel="noopener noreferrer"
