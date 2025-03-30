@@ -73,15 +73,22 @@
 
 .tag {
     display: inline-block;
-    background-color: var(--color-green-medium); /* Fondo verde medio */
-    color: var(--color-white); /* Texto blanco */
+    background-color: transparent; /* Fondo transparente */
+    color: var(--color-green-medium); /* Texto verde medio */
     font-size: 0.9rem; /* Tamaño de fuente pequeño */
     font-weight: 600; /* Texto ligeramente destacado */
     padding: 5px 10px; /* Espaciado interno */
+    border: 2px solid var(--color-green-medium); /* Borde verde medio */
     border-radius: 12px; /* Bordes redondeados */
     margin-bottom: 15px; /* Espaciado debajo de la etiqueta */
     text-transform: uppercase; /* Texto en mayúsculas */
     letter-spacing: 1px; /* Espaciado entre letras */
+    transition: all 0.3s ease; /* Transición suave para hover */
+}
+
+.tag:hover {
+    background-color: var(--color-green-medium); /* Fondo verde medio al pasar el cursor */
+    color: var(--color-white); /* Texto blanco al pasar el cursor */
 }
 
 @media (max-width: 768px) {
