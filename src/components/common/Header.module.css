@@ -16,7 +16,7 @@
     position: relative; /* Asegura que el logo esté por encima del fondo */
     z-index: 1; /* Coloca el logo por encima del fondo */
     width: 30%; /* Reduce el tamaño del logo en un 30% */
-    max-width: 110px; /* Ajusta el tamaño máximo del logo */
+    max-width: 115px; /* Ajusta el tamaño máximo del logo */
     height: 100px; /* Mantiene la proporción del logo */
-    transform: translate(0px, 5px); /* Posición para pantallas grandes */
+    transform: translate(-5px, 5px); /* Posición para pantallas grandes */
 }
