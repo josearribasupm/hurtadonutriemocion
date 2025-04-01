@@ -1,0 +1,48 @@
+.review {
+    position: fixed; /* Fija el módulo en la pantalla */
+    bottom: 200px; /* Posiciona el módulo encima de TipsSection */
+    right: 20px; /* Separación desde la parte derecha */
+    z-index: 1001; /* Asegura que esté por encima de otros elementos */
+    background: #ffffff; /* Fondo blanco */
+    padding: 50px 20px 0 20px; /* Espaciado interno */
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Sombra para destacar */
+    width: 300px; /* Ancho del módulo */
+    color: var(--color-green-dark); /* Texto en verde oscuro */
+    text-align: center;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    overflow: hidden;
+}
+
+.review a {
+    color: var(--color-green-medium); /* Color del enlace en verde medio */
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.review a:hover {
+    text-decoration: underline;
+}
+
+.closeButton {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    color: var(--color-green-dark); /* Botón de cerrar en verde oscuro */
+    font-size: 1.2rem;
+    cursor: pointer;
+    z-index: 1002; /* Asegura que esté por encima del contenido */
+}
+
+.closeButton:hover {
+    color: var(--color-green-medium); /* Cambia el color al pasar el cursor */
+}
+
+@media (max-width: 768px) {
+    .review {
+        bottom: 80px;
+    }
+}

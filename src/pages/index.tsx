@@ -9,6 +9,7 @@ import LegalNoticeSection from '../components/home/LegalNoticeSection';
 import CertificatesSection from '../components/home/CertificatesSection';
 import FAQSection from '../components/home/FAQSection';
 import TipsSection from '../components/home/TipsSection'; // Importa el nuevo componente
+import ReviewSection from '../components/home/ReviewSection'; // Importa el nuevo componente
 
 const Home: React.FC = () => {
     return (
@@ -20,6 +21,7 @@ const Home: React.FC = () => {
             <CertificatesSection useAltBackground={true} />
             <FAQSection />
             <LegalNoticeSection />
+            <ReviewSection /> {/* Añade el nuevo módulo aquí */}
             <TipsSection />
         </Layout>
     );
