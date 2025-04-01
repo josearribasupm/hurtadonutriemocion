@@ -44,5 +44,10 @@
 @media (max-width: 768px) {
     .review {
         bottom: 80px;
+        padding: 20px 10px 0 10px; /* Espaciado interno reducido */
+        font-size: 0.8rem; /* Tamaño de fuente reducido */
+        line-height: 1.3; /* Espaciado entre líneas reducido */
+        width: 90%; /* Ancho del módulo ajustado para pantallas pequeñas */
+        right: 5%; /* Separación desde la parte derecha */
     }
 }

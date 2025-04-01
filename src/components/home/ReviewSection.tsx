@@ -3,8 +3,10 @@ import styles from './ReviewSection.module.css';
 
 const ReviewSection: React.FC = () => {
     const [isClosed, setIsClosed] = useState(false); // Controla si el módulo está cerrado
+    const [isVisible, setIsVisible] = useState(false); // Controla si el módulo es visible después del scroll
 
     useEffect(() => {
+        setIsVisible(window.innerWidth >= 768); // Inicializa la visibilidad según el tamaño de la ventana
         // Verifica si el módulo fue cerrado previamente usando localStorage
         const reviewClosed = localStorage.getItem('reviewClosed');
         if (reviewClosed === 'true') {
@@ -12,12 +14,28 @@ const ReviewSection: React.FC = () => {
         }
     }, []);
 
+    useEffect(() => {
+        const handleScroll = () => {
+            if (window.innerWidth >= 768 || window.scrollY > 100) { // Muestra el módulo después de 100px de scroll
+                setIsVisible(true);
+            } else {
+                setIsVisible(false);
+            }
+        };
+
+        window.addEventListener('scroll', handleScroll);
+
+        return () => {
+            window.removeEventListener('scroll', handleScroll); // Limpia el evento al desmontar el componente
+        };
+    }, []);
+
     const handleClose = () => {
         setIsClosed(true); // Oculta el módulo
         localStorage.setItem('reviewClosed', 'true'); // Guarda el estado en localStorage
     };
 
-    if (isClosed) return null; // No renderiza el módulo si está cerrado
+    if (isClosed || !isVisible) return null; // No renderiza el módulo si está cerrado o no se ha hecho scroll
 
     return (
         <section className={styles.review}>
