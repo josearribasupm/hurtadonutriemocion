@@ -50,4 +50,9 @@
         width: 90%; /* Ancho del módulo ajustado para pantallas pequeñas */
         right: 5%; /* Separación desde la parte derecha */
     }
+    .closeButton {
+        top: 5px;
+        right: 5px;
+        font-size: 0.9rem; /* Tamaño de fuente reducido */
+    }
 }
