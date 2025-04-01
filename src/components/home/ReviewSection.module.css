@@ -51,8 +51,8 @@
         right: 5%; /* Separación desde la parte derecha */
     }
     .closeButton {
-        top: 5px;
-        right: 5px;
-        font-size: 0.9rem; /* Tamaño de fuente reducido */
+        top: 0px;
+        right: 0px;
+        font-size: 0.8rem; /* Tamaño de fuente reducido */
     }
 }
