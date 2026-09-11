@@ -18,6 +18,7 @@ const CertificatesSection: React.FC<CertificatesSectionProps> = ({ useAltBackgro
         '/files/DIPLOMAS_page-0004.jpg',
         '/files/DIPLOMAS_page-0005.jpg',
         '/files/DIPLOMAS_page-0006.jpg',
+        '/files/DIPLOMAS_page-0007.jpg',
     ];
 
     return (
