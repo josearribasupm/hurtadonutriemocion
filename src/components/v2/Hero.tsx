@@ -67,7 +67,7 @@ const Blobs: React.FC<{ p?: MotionValue<number>; end?: number }> = ({ p, end = 1
 
 const PortraitPhoto: React.FC<{ animated: boolean }> = ({ animated }) => (
     <motion.img
-        src={asset('/images/maria-jose-hurtado-moyano-2.png')}
+        src={asset('/images/maria-jose-hurtado-intro.webp')}
         alt="María José Hurtado, coach nutricional y emocional"
         width={354}
         height={704}
