@@ -4,7 +4,6 @@ export default function Document() {
     return (
         <Html lang="es">
             <Head>
-                <title>hurtadonutriemocion.com - María José Hurtado - Coach Nutricional y Emocional | Getafe | Madrid</title>
                 <meta
                     name="keywords"
                     content="Dietética,Nutrición,Alimentación,Coach,Emocional,Nutriemocional,Getafe,Madrid"
