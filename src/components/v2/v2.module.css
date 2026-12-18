@@ -146,13 +146,32 @@
 .reviewTitle { font-family: 'Raleway', sans-serif; font-size: 22px; font-weight: 800; }
 .reviewText { font-size: 16px; color: var(--grey); margin-top: 4px; }
 
-/* Formación */
-.scroller { display: flex; gap: 20px; overflow-x: auto; padding: 48px max(24px, calc((100% - 1072px) / 2)) 16px; scroll-snap-type: x mandatory; }
-.scroller::-webkit-scrollbar { height: 6px; }
-.scroller::-webkit-scrollbar-thumb { background: var(--mint); border-radius: 3px; }
-.diploma { flex: 0 0 min(360px, 80vw); aspect-ratio: 4 / 3; border-radius: 24px; overflow: hidden; background: var(--mint-light); scroll-snap-align: start; transition: transform 0.5s var(--ease); display: block; }
-.diploma:hover { transform: scale(1.04) rotate(-1deg); }
-.diploma img { width: 100%; height: 100%; object-fit: contain; display: block; }
+/* Formación: carrusel */
+.certHead { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; }
+.certCount { font-family: 'Raleway', sans-serif; font-size: 20px; font-weight: 700; color: var(--grey); letter-spacing: 0.04em; }
+.certCount span { font-size: 56px; font-weight: 800; color: var(--green-dark); letter-spacing: -0.03em; }
+.stage {
+    --cw: min(640px, 76vw);
+    position: relative; height: calc(var(--cw) / 1.414 + 32px); margin-top: 56px;
+    perspective: 1600px; touch-action: pan-y; outline: none; user-select: none; -webkit-user-select: none;
+}
+.stage:focus-visible { outline: 2px solid var(--green); outline-offset: 8px; border-radius: 24px; }
+.slide {
+    position: absolute; top: 0; left: 50%; margin-left: calc(var(--cw) / -2); width: var(--cw); aspect-ratio: 1.414; display: block;
+    background: #fff; border-radius: 20px; padding: 12px; box-shadow: 0 30px 70px rgba(27, 94, 32, 0.18), 0 2px 8px rgba(27, 94, 32, 0.08);
+    cursor: pointer; transform-style: preserve-3d; -webkit-tap-highlight-color: transparent;
+}
+.slide img { width: 100%; height: 100%; object-fit: contain; display: block; border-radius: 10px; pointer-events: none; }
+.certFoot { max-width: 1120px; margin: 40px auto 0; padding: 0 24px; display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; }
+.certCaption { flex: 1 1 420px; min-height: 64px; }
+.certTitle { font-family: 'Raleway', sans-serif; font-size: 26px; font-weight: 800; color: var(--green-dark); line-height: 1.2; letter-spacing: -0.015em; }
+.certIssuer { font-size: 16px; color: var(--grey); margin-top: 4px; }
+.certNav { display: flex; align-items: center; gap: 20px; }
+.certNav .dots { margin-top: 0; }
+.dotLight span { background: var(--mint); }
+.dotLight.dotOn span { background: var(--green); }
+.arrowLight { border-color: var(--mint); }
+.arrowGreen { background: var(--green); border-color: var(--green); }
 
 /* Preguntas */
 .faqBg { background: linear-gradient(135deg, var(--mint-light), var(--cream-light)); }
@@ -209,6 +228,11 @@
     .quote { font-size: 23px; }
     .aboutGrid { gap: 32px; }
     .faqQ { font-size: 18px; padding: 22px 0; }
+    .stage { --cw: 82vw; margin-top: 36px; }
+    .certCount span { font-size: 40px; }
+    .certTitle { font-size: 21px; }
+    .certFoot { padding: 0 20px; margin-top: 28px; }
+    .certNav { width: 100%; justify-content: space-between; }
     .review { padding: 24px; }
     .fullText { bottom: 40px; }
     .mobileBar {
@@ -224,5 +248,5 @@
 
 @media (prefers-reduced-motion: reduce) {
     .blobInner { animation: none; }
-    .btn, .card, .diploma, .arrow, .faqSign, .dot span { transition: none; }
+    .btn, .card, .arrow, .faqSign, .dot span { transition: none; }
 }

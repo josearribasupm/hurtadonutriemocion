@@ -75,7 +75,19 @@ export const TIPS = [
     'El cambio comienza con un pequeño paso. ¡Atrévete a darlo hoy!',
 ];
 
-export const DIPLOMAS = [1, 2, 3, 4, 5, 6, 7].map((n) => `/files/DIPLOMAS_page-000${n}.jpg`);
+export const DIPLOMAS: { src: string; title: string; issuer: string }[] = [
+    { src: '/files/DIPLOMAS_page-0001.jpg', title: 'Salud, Nutrición y Dietética', issuer: 'PUE · Proyecto Universidad Empresa' },
+    { src: '/files/DIPLOMAS_page-0002.jpg', title: 'Diplomado en Psicología Positiva', issuer: 'Euroinnova Business School · CEU' },
+    { src: '/files/DIPLOMAS_page-0003.jpg', title: 'Técnico Profesional en Dietética y Nutrición', issuer: 'Euroinnova Formación' },
+    { src: '/files/DIPLOMAS_page-0004.jpg', title: 'Especialista en Psicología del Éxito', issuer: 'Euroinnova Formación' },
+    { src: '/files/DIPLOMAS_page-0005.jpg', title: 'Coaching con PNL e Inteligencia Emocional', issuer: 'Euroinnova Formación' },
+    { src: '/files/DIPLOMAS_page-0006.jpg', title: 'Coach Nutricional', issuer: 'Universidad Antonio de Nebrija' },
+    {
+        src: '/files/DIPLOMAS_page-0007.jpg',
+        title: 'Psiconutrición aplicada a los trastornos de la conducta alimentaria',
+        issuer: 'UTAMED · Universidad Tecnológica Atlántico-Mediterráneo',
+    },
+];
 
 export const FAQS = [
     {

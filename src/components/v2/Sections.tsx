@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import styles from './v2.module.css';
 import { asset, CONTACT, DIPLOMAS, FAQS, HIGHLIGHTS, SERVICES, ServiceIcon, TIPS } from './data';
@@ -208,30 +208,144 @@ export const Tips: React.FC = () => {
     );
 };
 
-/* ---------- Formación ---------- */
-export const Certificates: React.FC = () => (
-    <section id="formacion" style={{ padding: '120px 0', position: 'relative' }}>
-        <Reveal className={styles.container}>
-            <h2 className={styles.h2}>
-                Mis certificados
-                <br />y formación.
-            </h2>
-            <p className={styles.lead} style={{ marginTop: 20, maxWidth: 700 }}>
-                Aquí puedes ver alguno de los estudios, títulos y certificaciones que he obtenido para seguir creciendo en el mundo de la nutrición. Cada uno de ellos me ayudará a
-                ofrecerte siempre los mejores consejos y soluciones.
-            </p>
-        </Reveal>
-        <Reveal delay={0.1}>
-            <div className={styles.scroller}>
-                {DIPLOMAS.map((src, n) => (
-                    <a key={src} className={styles.diploma} href={asset(src)} target="_blank" rel="noopener noreferrer" aria-label={`Ver diploma ${n + 1}`}>
-                        <img src={asset(src)} alt={`Diploma ${n + 1}`} loading="lazy" />
-                    </a>
-                ))}
-            </div>
-        </Reveal>
-    </section>
-);
+/* ---------- Formación: carrusel con el diploma activo en grande ---------- */
+const offsetFor = (i: number, active: number, n: number) => {
+    let d = (((i - active) % n) + n) % n;
+    if (d > n / 2) d -= n;
+    return d;
+};
+
+export const Certificates: React.FC = () => {
+    const reduce = useReducedMotion();
+    const n = DIPLOMAS.length;
+    const [active, setActive] = useState(0);
+    const dragged = useRef(false);
+    const go = (i: number) => setActive(((i % n) + n) % n);
+    const current = DIPLOMAS[active];
+    const spring = reduce ? { duration: 0 } : { type: 'spring' as const, stiffness: 240, damping: 30 };
+
+    return (
+        <section id="formacion" className={styles.sectionPad}>
+            <Reveal className={styles.container}>
+                <div className={styles.certHead}>
+                    <div>
+                        <h2 className={styles.h2}>
+                            Mis certificados
+                            <br />y formación.
+                        </h2>
+                        <p className={styles.lead} style={{ marginTop: 20, maxWidth: 640 }}>
+                            Aquí puedes ver alguno de los estudios, títulos y certificaciones que he obtenido para seguir creciendo en el mundo de la nutrición. Cada uno de ellos me
+                            ayudará a ofrecerte siempre los mejores consejos y soluciones.
+                        </p>
+                    </div>
+                    <p className={styles.certCount} aria-hidden="true">
+                        <span>{String(active + 1).padStart(2, '0')}</span> / {String(n).padStart(2, '0')}
+                    </p>
+                </div>
+            </Reveal>
+
+            <Reveal delay={0.1}>
+                <motion.div
+                    className={styles.stage}
+                    role="region"
+                    aria-roledescription="carrusel"
+                    aria-label="Certificados y formación"
+                    tabIndex={0}
+                    onKeyDown={(e) => {
+                        if (e.key === 'ArrowRight') go(active + 1);
+                        if (e.key === 'ArrowLeft') go(active - 1);
+                    }}
+                    onPanStart={() => {
+                        dragged.current = true;
+                    }}
+                    onPanEnd={(_, info) => {
+                        if (info.offset.x < -50) go(active + 1);
+                        else if (info.offset.x > 50) go(active - 1);
+                        setTimeout(() => (dragged.current = false), 50);
+                    }}
+                >
+                    {DIPLOMAS.map((d, i) => {
+                        const off = offsetFor(i, active, n);
+                        const dist = Math.abs(off);
+                        const isActive = off === 0;
+                        return (
+                            <motion.a
+                                key={d.src}
+                                href={asset(d.src)}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className={styles.slide}
+                                aria-label={isActive ? `Abrir diploma: ${d.title}` : `Ver diploma: ${d.title}`}
+                                aria-hidden={dist > 2}
+                                tabIndex={dist > 2 ? -1 : 0}
+                                draggable={false}
+                                onClick={(e) => {
+                                    if (dragged.current || !isActive) {
+                                        e.preventDefault();
+                                        if (!dragged.current) go(i);
+                                    }
+                                }}
+                                initial={false}
+                                animate={{
+                                    x: `${off * 64}%`,
+                                    scale: isActive ? 1 : dist === 1 ? 0.74 : 0.56,
+                                    rotateY: isActive ? 0 : off > 0 ? -18 : 18,
+                                    opacity: dist > 2 ? 0 : isActive ? 1 : dist === 1 ? 0.7 : 0.3,
+                                    zIndex: 10 - dist,
+                                }}
+                                transition={spring}
+                                style={{ pointerEvents: dist > 2 ? 'none' : 'auto' }}
+                            >
+                                <img src={asset(d.src)} alt={d.title} loading="lazy" draggable={false} />
+                            </motion.a>
+                        );
+                    })}
+                </motion.div>
+
+                <div className={styles.certFoot}>
+                    <div className={styles.certCaption} aria-live="polite">
+                        <AnimatePresence mode="wait">
+                            <motion.div
+                                key={active}
+                                initial={reduce ? false : { opacity: 0, y: 16 }}
+                                animate={{ opacity: 1, y: 0 }}
+                                exit={reduce ? undefined : { opacity: 0, y: -10 }}
+                                transition={{ duration: 0.4, ease: EASE }}
+                            >
+                                <p className={styles.certTitle}>{current.title}</p>
+                                <p className={styles.certIssuer}>{current.issuer}</p>
+                            </motion.div>
+                        </AnimatePresence>
+                    </div>
+                    <div className={styles.certNav}>
+                        <div className={styles.dots}>
+                            {DIPLOMAS.map((d, i) => (
+                                <button
+                                    key={d.src}
+                                    type="button"
+                                    className={`${styles.dot} ${styles.dotLight} ${i === active ? styles.dotOn : ''}`}
+                                    aria-label={`Diploma ${i + 1}: ${d.title}`}
+                                    aria-current={i === active}
+                                    onClick={() => go(i)}
+                                >
+                                    <span />
+                                </button>
+                            ))}
+                        </div>
+                        <div className={styles.arrows}>
+                            <button type="button" className={`${styles.arrow} ${styles.arrowLight}`} aria-label="Diploma anterior" onClick={() => go(active - 1)}>
+                                <Arrow dir="left" color="#1b5e20" />
+                            </button>
+                            <button type="button" className={`${styles.arrow} ${styles.arrowGreen}`} aria-label="Diploma siguiente" onClick={() => go(active + 1)}>
+                                <Arrow dir="right" color="#ffffff" />
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </Reveal>
+        </section>
+    );
+};
 
 /* ---------- Preguntas frecuentes ---------- */
 export const Faq: React.FC = () => {
