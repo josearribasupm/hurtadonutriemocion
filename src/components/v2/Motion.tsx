@@ -81,9 +81,14 @@ export const MorphShape: React.FC<{ className?: string; style?: React.CSSPropert
     );
 };
 
-/** true en pantallas estrechas (para ajustar los recortes de la portada). */
+/**
+ * true en pantallas estrechas (para ajustar los recortes de la portada).
+ * Arranca en true a propósito: el HTML que se exporta es estático, así que el móvil
+ * recibe ya la portada sin animación sin depender de que cargue e hidrate el JS.
+ * El escritorio pasa a la versión animada en cuanto se ejecuta el efecto.
+ */
 export function useIsNarrow(breakpoint = 767) {
-    const [narrow, setNarrow] = useState(false);
+    const [narrow, setNarrow] = useState(true);
     useEffect(() => {
         const mq = window.matchMedia(`(max-width: ${breakpoint}px)`);
         const update = () => setNarrow(mq.matches);

@@ -185,10 +185,11 @@ const HeroStatic: React.FC = () => (
 
 const Hero: React.FC<{ variant: Variant }> = ({ variant }) => {
     const reduce = useReducedMotion();
-    // En móvil, Safari/iOS desincroniza el progreso de scroll del hero fijo (la barra
-    // de direcciones cambia la altura del viewport) y rompe la animación. Se evita
-    // mostrando la portada estática, igual que con «reducir movimiento».
-    const narrow = useIsNarrow();
+    // En móvil y tablet vertical, Safari/iOS desincroniza el progreso de scroll del
+    // hero fijo (la barra de direcciones cambia la altura del viewport) y rompe la
+    // animación. Se evita mostrando la portada estática, igual que con «reducir
+    // movimiento». 1024px cubre también el iPad en vertical.
+    const narrow = useIsNarrow(1024);
     if (reduce || narrow) return <HeroStatic />;
     return variant === 'b' ? <HeroB /> : <HeroA />;
 };
