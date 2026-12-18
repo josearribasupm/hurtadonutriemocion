@@ -8,7 +8,9 @@ const nextConfig = {
   images: {
     unoptimized: true, // Desactiva la optimización de imágenes para sitios estáticos
   },
-  distDir: isDev ? 'out' : 'docs', // Usa 'out' para dev y 'docs' para build
+  // `next dev` usa .next para no tocar docs/ (lo que publica GitHub Pages).
+  // `next build` exporta a docs/ (o a out/ con NEXT_PUBLIC_IS_DEV=true).
+  distDir: !isProd ? '.next' : isDev ? 'out' : 'docs',
   ...(isProd && {
     basePath: process.env.NEXT_PUBLIC_BASE_PATH || '', // Usa la variable de entorno
     assetPrefix: process.env.NEXT_PUBLIC_BASE_PATH || '', // Usa la variable de entorno
