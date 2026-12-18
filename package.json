@@ -11,6 +11,7 @@
     "nojekyll": "mkdir -p docs && touch docs/.nojekyll"
   },
   "dependencies": {
+    "motion": "^12.43.0",
     "next": "latest",
     "react": "latest",
     "react-dom": "latest",
