@@ -33,7 +33,7 @@ export const About: React.FC = () => (
     <section id="conoceme" className={`${styles.sectionPad} ${styles.aboutBg}`}>
         <div className={`${styles.container} ${styles.aboutGrid}`}>
             <Reveal className={styles.aboutPhoto}>
-                <img src={asset('/images/maria-jose-hurtado-moyano.jpg')} alt="María José Hurtado" loading="lazy" />
+                <img src={asset('/images/maria-jose-hurtado-office.png')} alt="María José Hurtado" loading="lazy" />
             </Reveal>
             <Reveal delay={0.12} className={styles.aboutText}>
                 <p className={styles.eyebrow}>Hola, soy</p>
