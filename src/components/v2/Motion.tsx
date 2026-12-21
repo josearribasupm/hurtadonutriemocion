@@ -100,6 +100,24 @@ export function useIsNarrow(breakpoint = 767) {
 }
 
 /**
+ * true on phones and tablets, including iPad landscape.
+ * Safari/iOS changes the visual viewport when the address bar shows or hides,
+ * which desyncs the sticky scroll animation. Coarse pointers cover touch iPads
+ * wider than 1024px. Starts true so the static HTML export is already safe.
+ */
+export function useCompactHero() {
+    const [compact, setCompact] = useState(true);
+    useEffect(() => {
+        const mq = window.matchMedia('(max-width: 1024px), (pointer: coarse), (hover: none), (max-height: 500px)');
+        const update = () => setCompact(mq.matches);
+        update();
+        mq.addEventListener('change', update);
+        return () => mq.removeEventListener('change', update);
+    }, []);
+    return compact;
+}
+
+/**
  * Progreso (0 → 1) de un tramo alto con contenido fijo (sticky):
  * 0 cuando su borde superior llega arriba y 1 cuando su borde inferior toca el final de la pantalla.
  * Se calcula con el scroll de la página para que sea estable en todos los navegadores.

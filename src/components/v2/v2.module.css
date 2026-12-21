@@ -10,6 +10,7 @@
     --ink: #1d1d1f;
     --grey: #455a64;
     --nav-h: 72px;
+    --mobile-bar-space: 0px;
     --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
     font-family: 'Inter', system-ui, sans-serif;
     color: var(--ink);
@@ -73,6 +74,37 @@
 .heroStatic { position: relative; overflow: hidden; }
 .heroInner { position: relative; width: 100%; max-width: 1120px; margin: 0 auto; padding: 56px 24px 0; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 40px; }
 .heroText { flex: 999 1 520px; min-width: 0; padding-bottom: 88px; transform-origin: 0 60%; }
+
+/* Static cover on phones/tablets: fill the visible Safari viewport and leave room for the bottom bar. */
+.heroTrackStatic .heroStatic {
+    min-height: calc(100svh - var(--nav-h));
+    height: calc(100svh - var(--nav-h));
+    display: flex;
+    flex-direction: column;
+    padding-bottom: var(--mobile-bar-space);
+    box-sizing: border-box;
+}
+.heroTrackStatic .heroInner {
+    flex: 1 1 auto;
+    min-height: 0;
+    width: 100%;
+    padding-bottom: 8px;
+}
+.heroTrackStatic .heroPhoto {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    min-height: 0;
+}
+.heroTrackStatic .heroPhoto img {
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 100%;
+    object-fit: contain;
+    object-position: bottom center;
+    background: transparent;
+}
 .badge { display: inline-block; border: 1.5px solid var(--green-dark); color: var(--green-dark); font-size: 13px; font-weight: 700; letter-spacing: 0.12em; padding: 7px 14px; border-radius: 980px; }
 .h1 { font-size: clamp(52px, 8vw, 116px); line-height: 0.98; font-weight: 800; color: var(--green-dark); margin-top: 28px; }
 .h1 span { display: block; }
@@ -217,13 +249,53 @@
     .menuBtn { display: inline-flex; }
 }
 
-/* Tablet vertical: la portada es estática (ver Hero.tsx), se centra como en móvil */
+/* Tablet portrait: static cover, stacked and centered */
 @media (min-width: 768px) and (max-width: 1024px) {
     .heroInner { justify-content: center; text-align: center; gap: 24px; }
     .heroText { flex-basis: 100%; padding-bottom: 0; }
     .heroCtas { justify-content: center; }
     .heroLead { margin-left: auto; margin-right: auto; }
-    .heroPhoto { max-width: 240px; margin: 0 auto; }
+    .heroPhoto { max-width: 280px; margin: 0 auto; }
+    .heroTrackStatic .heroInner { padding-top: 28px; }
+    .heroTrackStatic .h1 { font-size: clamp(40px, 6vw, 56px); }
+    .heroTrackStatic .heroPhoto { max-width: none; flex: 1 1 auto; }
+    .heroTrackStatic .heroPhoto img { max-height: 100%; max-width: min(320px, 42vw); }
+}
+
+/* Compact / touch: iPhone, iPad landscape, short viewports */
+@media (max-width: 1024px), (pointer: coarse), (max-height: 500px) {
+    .heroTrackStatic .heroInner {
+        flex-direction: column;
+        flex-wrap: nowrap;
+        align-items: center;
+        justify-content: flex-start;
+        text-align: center;
+        gap: 12px;
+        padding: 16px 20px 8px;
+    }
+    .heroTrackStatic .heroText { flex: 0 0 auto; width: 100%; padding-bottom: 0; }
+    .heroTrackStatic .heroCtas { justify-content: center; margin-top: 16px; gap: 16px; }
+    .heroTrackStatic .heroLead { margin-left: auto; margin-right: auto; }
+    .heroTrackStatic .heroPhoto { flex: 1 1 auto; width: 100%; max-width: none; margin: 0; }
+}
+
+/* Phone landscape and short tablets: text and photo side by side so both fit */
+@media (orientation: landscape) and (max-height: 820px) {
+    .heroTrackStatic .heroInner {
+        flex-direction: row;
+        flex-wrap: nowrap;
+        align-items: center;
+        justify-content: center;
+        text-align: left;
+        gap: 20px;
+        padding: 12px 24px 8px;
+    }
+    .heroTrackStatic .heroText { flex: 1 1 52%; width: auto; text-align: left; }
+    .heroTrackStatic .heroCtas { justify-content: flex-start; }
+    .heroTrackStatic .heroLead { margin-left: 0; margin-right: 0; }
+    .heroTrackStatic .h1 { font-size: clamp(28px, 5.4vw, 48px); margin-top: 10px; }
+    .heroTrackStatic .heroPhoto { flex: 0 1 38%; height: 100%; max-width: 280px; }
+    .heroTrackStatic .heroPhoto img { height: 100%; width: auto; max-width: 100%; }
 }
 
 @media (max-width: 767px) {
@@ -236,6 +308,10 @@
     .heroCtas { justify-content: center; }
     .heroLead { font-size: 18px; margin-left: auto; margin-right: auto; }
     .heroPhoto { max-width: 150px; margin: 0 auto; }
+    .heroTrackStatic .h1 { font-size: clamp(28px, 8vw, 36px); margin-top: 10px; line-height: 1.02; }
+    .heroTrackStatic .heroLead { font-size: 16px; margin-top: 12px; }
+    .heroTrackStatic .badge { font-size: 11px; padding: 5px 12px; }
+    .heroTrackStatic .heroPhoto img { max-width: min(220px, 62vw); }
     .heroTrackA { height: 230vh; }
     .heroTrackB { height: 320vh; }
     .statValue { font-size: 30px; }
@@ -254,8 +330,10 @@
     .certNav { width: 100%; justify-content: space-between; }
     .review { padding: 24px; }
     .fullText { bottom: 40px; }
+    .root { --mobile-bar-space: calc(96px + env(safe-area-inset-bottom, 0px)); }
     .mobileBar {
-        display: flex; position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 60;
+        display: flex; position: fixed; left: 12px; right: 12px;
+        bottom: calc(12px + env(safe-area-inset-bottom, 0px)); z-index: 60;
         background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
         border: 1px solid var(--mint); border-radius: 22px; padding: 10px 10px 10px 18px;
         align-items: center; justify-content: space-between; gap: 12px; box-shadow: 0 8px 30px rgba(27, 94, 32, 0.22);

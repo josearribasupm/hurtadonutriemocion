@@ -2,7 +2,7 @@ import React, { useRef } from 'react';
 import { motion, useMotionValue, useReducedMotion, useTransform, MotionValue } from 'motion/react';
 import styles from './v2.module.css';
 import { asset, CONTACT } from './data';
-import { EASE, useIsNarrow, useTrackProgress } from './Motion';
+import { EASE, useCompactHero, useIsNarrow, useTrackProgress } from './Motion';
 
 type Variant = 'a' | 'b';
 
@@ -67,10 +67,10 @@ const Blobs: React.FC<{ p?: MotionValue<number>; end?: number }> = ({ p, end = 1
 
 const PortraitPhoto: React.FC<{ animated: boolean }> = ({ animated }) => (
     <motion.img
-        src={asset('/images/maria-jose-hurtado-intro.webp')}
+        src={asset('/images/maria-jose-hurtado-intro.png')}
         alt="María José Hurtado, coach nutricional y emocional"
-        width={354}
-        height={704}
+        width={720}
+        height={1440}
         {...(animated ? { initial: { opacity: 0, scale: 1.2 }, animate: { opacity: 1, scale: 1 }, transition: { duration: 1.6, ease: EASE } } : {})}
     />
 );
@@ -168,7 +168,7 @@ const HeroB: React.FC = () => {
 
 /** Versión sin movimiento (preferencia «reducir movimiento»). */
 const HeroStatic: React.FC = () => (
-    <section id="inicio" className={styles.heroTrack}>
+    <section id="inicio" className={`${styles.heroTrack} ${styles.heroTrackStatic}`}>
         <div className={styles.heroStatic}>
             <Blobs />
             <div className={styles.heroInner}>
@@ -185,12 +185,11 @@ const HeroStatic: React.FC = () => (
 
 const Hero: React.FC<{ variant: Variant }> = ({ variant }) => {
     const reduce = useReducedMotion();
-    // En móvil y tablet vertical, Safari/iOS desincroniza el progreso de scroll del
-    // hero fijo (la barra de direcciones cambia la altura del viewport) y rompe la
-    // animación. Se evita mostrando la portada estática, igual que con «reducir
-    // movimiento». 1024px cubre también el iPad en vertical.
-    const narrow = useIsNarrow(1024);
-    if (reduce || narrow) return <HeroStatic />;
+    // On phones and tablets, Safari/iOS desyncs sticky scroll progress because
+    // the address bar changes the viewport height. Show the static cover instead,
+    // same as prefers-reduced-motion. Compact covers iPhone and iPad, including landscape.
+    const compact = useCompactHero();
+    if (reduce || compact) return <HeroStatic />;
     return variant === 'b' ? <HeroB /> : <HeroA />;
 };
 
