@@ -170,7 +170,6 @@ const HeroB: React.FC = () => {
 const HeroStatic: React.FC = () => (
     <section id="inicio" className={`${styles.heroTrack} ${styles.heroTrackStatic}`}>
         <div className={styles.heroStatic}>
-            <Blobs />
             <div className={styles.heroInner}>
                 <div className={styles.heroText}>
                     <HeroText animated={false} />

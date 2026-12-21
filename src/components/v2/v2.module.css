@@ -83,6 +83,9 @@
     flex-direction: column;
     padding-bottom: var(--mobile-bar-space);
     box-sizing: border-box;
+    background:
+        radial-gradient(ellipse 72% 46% at 0% 100%, rgba(46, 125, 50, 0.14) 0 64%, transparent 64.5%),
+        radial-gradient(ellipse 78% 54% at 100% 0%, rgba(255, 255, 255, 0.45) 0 64%, transparent 64.5%);
 }
 .heroTrackStatic .heroInner {
     flex: 1 1 auto;
@@ -311,6 +314,7 @@
     .heroTrackStatic .h1 { font-size: clamp(28px, 8vw, 36px); margin-top: 10px; line-height: 1.02; }
     .heroTrackStatic .heroLead { font-size: 16px; margin-top: 12px; }
     .heroTrackStatic .badge { font-size: 11px; padding: 5px 12px; }
+    .heroTrackStatic .heroPhoto { transform: translateY(20px); }
     .heroTrackStatic .heroPhoto img { max-width: min(220px, 62vw); }
     .heroTrackA { height: 230vh; }
     .heroTrackB { height: 320vh; }
